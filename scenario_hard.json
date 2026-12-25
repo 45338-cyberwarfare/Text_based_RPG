@@ -1,0 +1,2510 @@
+{
+  "military": {
+    "Border Patrol — Funding Dispute": {
+      "rating": 1,
+      "text": "Border Patrol is now a national priority. The budget is under pressure and departments disagree over who should bear the cost. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -9, Economy -7).",
+        "M": -9,
+        "E": -7,
+        "P": 5,
+        "D": 7
+      },
+      "2": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -10, Diplomacy -7).",
+        "M": -10,
+        "E": 6,
+        "P": 5,
+        "D": -7
+      },
+      "3": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -11, Public Support -9).",
+        "M": -11,
+        "E": 4,
+        "P": -9,
+        "D": 7
+      }
+    },
+    "Border Patrol — Readiness Review": {
+      "rating": 2,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to readiness review without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Reduce the operation's scope and invest in intelligence instead. (Military -9, Economy -9).",
+        "M": -9,
+        "E": -9,
+        "P": 6,
+        "D": 5
+      },
+      "2": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -9, Diplomacy -9).",
+        "M": -9,
+        "E": 7,
+        "P": 6,
+        "D": -9
+      },
+      "3": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -8, Public Support -6).",
+        "M": -8,
+        "E": 8,
+        "P": -6,
+        "D": 7
+      }
+    },
+    "Border Patrol — Equipment Shortage": {
+      "rating": 3,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to equipment shortage without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Keep forces on standby and pursue a controlled de-escalation. (Military -10, Diplomacy -10).",
+        "M": -10,
+        "E": 8,
+        "P": 6,
+        "D": -10
+      },
+      "2": {
+        "text": "Expand patrol coverage with civilian oversight and clear limits. (Military -9, Economy -10).",
+        "M": -9,
+        "E": -10,
+        "P": 5,
+        "D": 7
+      },
+      "3": {
+        "text": "Order a visible show of readiness while keeping a negotiation channel open. (Military -12, Public Support -8).",
+        "M": -12,
+        "E": 5,
+        "P": -8,
+        "D": 4
+      }
+    },
+    "Border Patrol — Leadership Change": {
+      "rating": 1,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to leadership change without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -12, Public Support -8).",
+        "M": -12,
+        "E": 8,
+        "P": -8,
+        "D": 5
+      },
+      "2": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -9, Economy -8).",
+        "M": -9,
+        "E": -8,
+        "P": 5,
+        "D": 5
+      },
+      "3": {
+        "text": "Reduce the operation's scope and invest in intelligence instead. (Military -8, Diplomacy -10).",
+        "M": -8,
+        "E": 7,
+        "P": 8,
+        "D": -10
+      }
+    },
+    "Border Patrol — Public Inquiry": {
+      "rating": 2,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to public inquiry without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -9, Economy -10).",
+        "M": -9,
+        "E": -10,
+        "P": 6,
+        "D": 5
+      },
+      "2": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -12, Diplomacy -7).",
+        "M": -12,
+        "E": 6,
+        "P": 4,
+        "D": -7
+      },
+      "3": {
+        "text": "Expand patrol coverage with civilian oversight and clear limits. (Military -8, Public Support -10).",
+        "M": -8,
+        "E": 6,
+        "P": -10,
+        "D": 8
+      }
+    },
+    "Border Patrol — Unexpected Incident": {
+      "rating": 3,
+      "text": "Border Patrol is now a national priority. An unexpected incident has forced the cabinet to act before all facts are known. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -11, Public Support -9).",
+        "M": -11,
+        "E": 7,
+        "P": -9,
+        "D": 6
+      },
+      "2": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -12, Diplomacy -10).",
+        "M": -12,
+        "E": 6,
+        "P": 7,
+        "D": -10
+      },
+      "3": {
+        "text": "Secure critical routes first and postpone the wider operation. (Military -9, Economy -7).",
+        "M": -9,
+        "E": -7,
+        "P": 5,
+        "D": 5
+      }
+    },
+    "Border Patrol — Modernisation Plan": {
+      "rating": 1,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to modernisation plan without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -10, Diplomacy -7).",
+        "M": -10,
+        "E": 6,
+        "P": 7,
+        "D": -7
+      },
+      "2": {
+        "text": "Keep forces on standby and pursue a controlled de-escalation. (Military -10, Economy -9).",
+        "M": -10,
+        "E": -9,
+        "P": 8,
+        "D": 7
+      },
+      "3": {
+        "text": "Move specialist units to the highest-risk area, leaving other regions thinner. (Military -9, Public Support -8).",
+        "M": -9,
+        "E": 7,
+        "P": -8,
+        "D": 8
+      }
+    },
+    "Border Patrol — Recruitment Drive": {
+      "rating": 2,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to recruitment drive without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -8, Economy -6).",
+        "M": -8,
+        "E": -6,
+        "P": 8,
+        "D": 5
+      },
+      "2": {
+        "text": "Secure critical routes first and postpone the wider operation. (Military -11, Diplomacy -6).",
+        "M": -11,
+        "E": 7,
+        "P": 5,
+        "D": -6
+      },
+      "3": {
+        "text": "Move specialist units to the highest-risk area, leaving other regions thinner. (Military -9, Public Support -8).",
+        "M": -9,
+        "E": 4,
+        "P": -8,
+        "D": 5
+      }
+    },
+    "Border Patrol — Security Warning": {
+      "rating": 3,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to security warning without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -8, Economy -9).",
+        "M": -8,
+        "E": -9,
+        "P": 5,
+        "D": 7
+      },
+      "2": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -11, Diplomacy -10).",
+        "M": -11,
+        "E": 6,
+        "P": 5,
+        "D": -10
+      },
+      "3": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -8, Public Support -6).",
+        "M": -8,
+        "E": 5,
+        "P": -6,
+        "D": 5
+      }
+    },
+    "Border Patrol — International Request": {
+      "rating": 1,
+      "text": "Border Patrol is now a national priority. The situation has escalated and the government must respond to international request without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Order a visible show of readiness while keeping a negotiation channel open. (Military -8, Diplomacy -9).",
+        "M": -8,
+        "E": 5,
+        "P": 6,
+        "D": -9
+      },
+      "2": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -12, Economy -9).",
+        "M": -12,
+        "E": -9,
+        "P": 6,
+        "D": 6
+      },
+      "3": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -10, Public Support -10).",
+        "M": -10,
+        "E": 7,
+        "P": -10,
+        "D": 7
+      }
+    },
+    "Naval Fleet — Funding Dispute": {
+      "rating": 2,
+      "text": "Naval Fleet is now a national priority. The budget is under pressure and departments disagree over who should bear the cost. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -11, Economy -9).",
+        "M": -11,
+        "E": -9,
+        "P": 7,
+        "D": 6
+      },
+      "2": {
+        "text": "Expand patrol coverage with civilian oversight and clear limits. (Military -9, Diplomacy -6).",
+        "M": -9,
+        "E": 7,
+        "P": 8,
+        "D": -6
+      },
+      "3": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -10, Public Support -10).",
+        "M": -10,
+        "E": 4,
+        "P": -10,
+        "D": 5
+      }
+    },
+    "Naval Fleet — Readiness Review": {
+      "rating": 3,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to readiness review without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Expand patrol coverage with civilian oversight and clear limits. (Military -8, Economy -9).",
+        "M": -8,
+        "E": -9,
+        "P": 7,
+        "D": 6
+      },
+      "2": {
+        "text": "Order a visible show of readiness while keeping a negotiation channel open. (Military -9, Diplomacy -8).",
+        "M": -9,
+        "E": 7,
+        "P": 4,
+        "D": -8
+      },
+      "3": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -8, Public Support -9).",
+        "M": -8,
+        "E": 4,
+        "P": -9,
+        "D": 6
+      }
+    },
+    "Naval Fleet — Equipment Shortage": {
+      "rating": 1,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to equipment shortage without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -12, Economy -6).",
+        "M": -12,
+        "E": -6,
+        "P": 6,
+        "D": 6
+      },
+      "2": {
+        "text": "Secure critical routes first and postpone the wider operation. (Military -8, Public Support -9).",
+        "M": -8,
+        "E": 7,
+        "P": -9,
+        "D": 7
+      },
+      "3": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -9, Diplomacy -8).",
+        "M": -9,
+        "E": 6,
+        "P": 5,
+        "D": -8
+      }
+    },
+    "Naval Fleet — Leadership Change": {
+      "rating": 2,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to leadership change without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -9, Economy -6).",
+        "M": -9,
+        "E": -6,
+        "P": 5,
+        "D": 8
+      },
+      "2": {
+        "text": "Reduce the operation's scope and invest in intelligence instead. (Military -10, Public Support -9).",
+        "M": -10,
+        "E": 7,
+        "P": -9,
+        "D": 6
+      },
+      "3": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -8, Diplomacy -10).",
+        "M": -8,
+        "E": 4,
+        "P": 8,
+        "D": -10
+      }
+    },
+    "Naval Fleet — Public Inquiry": {
+      "rating": 3,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to public inquiry without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -11, Public Support -9).",
+        "M": -11,
+        "E": 5,
+        "P": -9,
+        "D": 8
+      },
+      "2": {
+        "text": "Order a visible show of readiness while keeping a negotiation channel open. (Military -8, Diplomacy -7).",
+        "M": -8,
+        "E": 7,
+        "P": 8,
+        "D": -7
+      },
+      "3": {
+        "text": "Secure critical routes first and postpone the wider operation. (Military -9, Economy -8).",
+        "M": -9,
+        "E": -8,
+        "P": 6,
+        "D": 5
+      }
+    },
+    "Naval Fleet — Unexpected Incident": {
+      "rating": 1,
+      "text": "Naval Fleet is now a national priority. An unexpected incident has forced the cabinet to act before all facts are known. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -10, Economy -6).",
+        "M": -10,
+        "E": -6,
+        "P": 8,
+        "D": 4
+      },
+      "2": {
+        "text": "Secure critical routes first and postpone the wider operation. (Military -9, Diplomacy -8).",
+        "M": -9,
+        "E": 4,
+        "P": 7,
+        "D": -8
+      },
+      "3": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -12, Public Support -10).",
+        "M": -12,
+        "E": 7,
+        "P": -10,
+        "D": 7
+      }
+    },
+    "Naval Fleet — Modernisation Plan": {
+      "rating": 2,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to modernisation plan without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Expand patrol coverage with civilian oversight and clear limits. (Military -10, Public Support -9).",
+        "M": -10,
+        "E": 8,
+        "P": -9,
+        "D": 4
+      },
+      "2": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -12, Diplomacy -7).",
+        "M": -12,
+        "E": 4,
+        "P": 7,
+        "D": -7
+      },
+      "3": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -10, Economy -10).",
+        "M": -10,
+        "E": -10,
+        "P": 5,
+        "D": 8
+      }
+    },
+    "Naval Fleet — Recruitment Drive": {
+      "rating": 3,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to recruitment drive without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -11, Public Support -6).",
+        "M": -11,
+        "E": 5,
+        "P": -6,
+        "D": 7
+      },
+      "2": {
+        "text": "Reduce the operation's scope and invest in intelligence instead. (Military -12, Economy -9).",
+        "M": -12,
+        "E": -9,
+        "P": 8,
+        "D": 7
+      },
+      "3": {
+        "text": "Keep forces on standby and pursue a controlled de-escalation. (Military -9, Diplomacy -8).",
+        "M": -9,
+        "E": 8,
+        "P": 7,
+        "D": -8
+      }
+    },
+    "Naval Fleet — Security Warning": {
+      "rating": 1,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to security warning without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Move specialist units to the highest-risk area, leaving other regions thinner. (Military -10, Diplomacy -8).",
+        "M": -10,
+        "E": 5,
+        "P": 7,
+        "D": -8
+      },
+      "2": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -12, Economy -7).",
+        "M": -12,
+        "E": -7,
+        "P": 6,
+        "D": 5
+      },
+      "3": {
+        "text": "Share operational duties with regional partners under a strict timetable. (Military -10, Public Support -7).",
+        "M": -10,
+        "E": 5,
+        "P": -7,
+        "D": 8
+      }
+    },
+    "Naval Fleet — International Request": {
+      "rating": 2,
+      "text": "Naval Fleet is now a national priority. The situation has escalated and the government must respond to international request without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Order a visible show of readiness while keeping a negotiation channel open. (Military -8, Public Support -9).",
+        "M": -8,
+        "E": 6,
+        "P": -9,
+        "D": 7
+      },
+      "2": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -11, Diplomacy -9).",
+        "M": -11,
+        "E": 6,
+        "P": 5,
+        "D": -9
+      },
+      "3": {
+        "text": "Move specialist units to the highest-risk area, leaving other regions thinner. (Military -9, Economy -7).",
+        "M": -9,
+        "E": -7,
+        "P": 8,
+        "D": 6
+      }
+    },
+    "Air Defence — Funding Dispute": {
+      "rating": 3,
+      "text": "Air Defence is now a national priority. The budget is under pressure and departments disagree over who should bear the cost. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Protect key installations but leave secondary objectives for later. (Military -8, Diplomacy -10).",
+        "M": -8,
+        "E": 6,
+        "P": 5,
+        "D": -10
+      },
+      "2": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -12, Public Support -6).",
+        "M": -12,
+        "E": 7,
+        "P": -6,
+        "D": 6
+      },
+      "3": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -8, Economy -7).",
+        "M": -8,
+        "E": -7,
+        "P": 7,
+        "D": 6
+      }
+    },
+    "Air Defence — Readiness Review": {
+      "rating": 1,
+      "text": "Air Defence is now a national priority. The situation has escalated and the government must respond to readiness review without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -12, Public Support -8).",
+        "M": -12,
+        "E": 7,
+        "P": -8,
+        "D": 7
+      },
+      "2": {
+        "text": "Expand patrol coverage with civilian oversight and clear limits. (Military -9, Diplomacy -7).",
+        "M": -9,
+        "E": 6,
+        "P": 5,
+        "D": -7
+      },
+      "3": {
+        "text": "Move specialist units to the highest-risk area, leaving other regions thinner. (Military -10, Economy -8).",
+        "M": -10,
+        "E": -8,
+        "P": 7,
+        "D": 6
+      }
+    },
+    "Air Defence — Equipment Shortage": {
+      "rating": 2,
+      "text": "Air Defence is now a national priority. The situation has escalated and the government must respond to equipment shortage without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Use a short, intensive deployment to contain the threat quickly. (Military -10, Economy -8).",
+        "M": -10,
+        "E": -8,
+        "P": 5,
+        "D": 6
+      },
+      "2": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -11, Public Support -10).",
+        "M": -11,
+        "E": 7,
+        "P": -10,
+        "D": 8
+      },
+      "3": {
+        "text": "Reinforce vulnerable posts while asking local officials to help prevent escalation. (Military -11, Diplomacy -6).",
+        "M": -11,
+        "E": 8,
+        "P": 5,
+        "D": -6
+      }
+    },
+    "Air Defence — Leadership Change": {
+      "rating": 3,
+      "text": "Air Defence is now a national priority. The situation has escalated and the government must respond to leadership change without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Order a visible show of readiness while keeping a negotiation channel open. (Military -9, Diplomacy -7).",
+        "M": -9,
+        "E": 7,
+        "P": 7,
+        "D": -7
+      },
+      "2": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -9, Public Support -10).",
+        "M": -9,
+        "E": 6,
+        "P": -10,
+        "D": 7
+      },
+      "3": {
+        "text": "Secure critical routes first and postpone the wider operation. (Military -9, Economy -9).",
+        "M": -9,
+        "E": -9,
+        "P": 7,
+        "D": 4
+      }
+    },
+    "Air Defence — Public Inquiry": {
+      "rating": 1,
+      "text": "Air Defence is now a national priority. The situation has escalated and the government must respond to public inquiry without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Authorize a rapid response, then review its cost and impact after one week. (Military -11, Public Support -9).",
+        "M": -11,
+        "E": 8,
+        "P": -9,
+        "D": 6
+      },
+      "2": {
+        "text": "Use a coordinated checkpoint plan rather than a broad deployment. (Military -12, Economy -6).",
+        "M": -12,
+        "E": -6,
+        "P": 5,
+        "D": 4
+      },
+      "3": {
+        "text": "Move specialist units to the highest-risk area, leaving other regions thinner. (Military -10, Diplomacy -10).",
+        "M": -10,
+        "E": 6,
+        "P": 8,
+        "D": -10
+      }
+    }
+  },
+  "economic": {
+    "Small Businesses — Tax Reform Debate": {
+      "rating": 1,
+      "text": "Small Businesses is now a national priority. A proposed reform could help in the long term but create immediate winners and losers. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Introduce a temporary tax adjustment with a strict review date. (Economy -9, Diplomacy -9).",
+        "M": 4,
+        "E": -9,
+        "P": 6,
+        "D": -9
+      },
+      "2": {
+        "text": "Support small businesses while requiring them to meet clear conditions. (Military -6, Economy -12).",
+        "M": -6,
+        "E": -12,
+        "P": 6,
+        "D": 6
+      },
+      "3": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -9, Public Support -6).",
+        "M": 7,
+        "E": -9,
+        "P": -6,
+        "D": 7
+      }
+    },
+    "Small Businesses — Investment Proposal": {
+      "rating": 2,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to investment proposal without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Military -9, Economy -9).",
+        "M": -9,
+        "E": -9,
+        "P": 8,
+        "D": 5
+      },
+      "2": {
+        "text": "Prioritize jobs and supply chains, accepting a short-term budget strain. (Economy -8, Diplomacy -7).",
+        "M": 7,
+        "E": -8,
+        "P": 6,
+        "D": -7
+      },
+      "3": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -8, Public Support -8).",
+        "M": 4,
+        "E": -8,
+        "P": -8,
+        "D": 5
+      }
+    },
+    "Small Businesses — Supply Shortage": {
+      "rating": 3,
+      "text": "Small Businesses is now a national priority. A shortage is spreading and each response shifts costs onto another group. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Prioritize jobs and supply chains, accepting a short-term budget strain. (Economy -12, Public Support -7).",
+        "M": 6,
+        "E": -12,
+        "P": -7,
+        "D": 5
+      },
+      "2": {
+        "text": "Freeze new spending and negotiate a slower, more predictable rollout. (Economy -9, Diplomacy -6).",
+        "M": 7,
+        "E": -9,
+        "P": 7,
+        "D": -6
+      },
+      "3": {
+        "text": "Delay the full reform and test a smaller version in one region. (Military -7, Economy -10).",
+        "M": -7,
+        "E": -10,
+        "P": 5,
+        "D": 6
+      }
+    },
+    "Small Businesses — Price Surge": {
+      "rating": 1,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to price surge without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Use a limited subsidy now and phase out support as conditions improve. (Military -8, Economy -9).",
+        "M": -8,
+        "E": -9,
+        "P": 5,
+        "D": 7
+      },
+      "2": {
+        "text": "Delay the full reform and test a smaller version in one region. (Economy -11, Diplomacy -6).",
+        "M": 8,
+        "E": -11,
+        "P": 7,
+        "D": -6
+      },
+      "3": {
+        "text": "Introduce a temporary tax adjustment with a strict review date. (Economy -11, Public Support -10).",
+        "M": 5,
+        "E": -11,
+        "P": -10,
+        "D": 6
+      }
+    },
+    "Small Businesses — Jobs Report": {
+      "rating": 2,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to jobs report without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Redirect funds to protect essential supplies and prevent a wider disruption. (Military -6, Economy -10).",
+        "M": -6,
+        "E": -10,
+        "P": 6,
+        "D": 5
+      },
+      "2": {
+        "text": "Introduce a temporary tax adjustment with a strict review date. (Economy -11, Public Support -9).",
+        "M": 7,
+        "E": -11,
+        "P": -9,
+        "D": 7
+      },
+      "3": {
+        "text": "Protect consumers first while asking larger firms to absorb part of the cost. (Economy -10, Diplomacy -9).",
+        "M": 6,
+        "E": -10,
+        "P": 6,
+        "D": -9
+      }
+    },
+    "Small Businesses — Budget Review": {
+      "rating": 3,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to budget review without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Release emergency funding but attach public reporting requirements. (Military -9, Economy -9).",
+        "M": -9,
+        "E": -9,
+        "P": 7,
+        "D": 6
+      },
+      "2": {
+        "text": "Prioritize jobs and supply chains, accepting a short-term budget strain. (Economy -12, Public Support -10).",
+        "M": 8,
+        "E": -12,
+        "P": -10,
+        "D": 7
+      },
+      "3": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Economy -8, Diplomacy -7).",
+        "M": 5,
+        "E": -8,
+        "P": 4,
+        "D": -7
+      }
+    },
+    "Small Businesses — Export Opportunity": {
+      "rating": 1,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to export opportunity without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Introduce a temporary tax adjustment with a strict review date. (Economy -10, Diplomacy -7).",
+        "M": 7,
+        "E": -10,
+        "P": 7,
+        "D": -7
+      },
+      "2": {
+        "text": "Support small businesses while requiring them to meet clear conditions. (Military -10, Economy -9).",
+        "M": -10,
+        "E": -9,
+        "P": 5,
+        "D": 5
+      },
+      "3": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Economy -8, Public Support -10).",
+        "M": 4,
+        "E": -8,
+        "P": -10,
+        "D": 5
+      }
+    },
+    "Small Businesses — Regulatory Dispute": {
+      "rating": 2,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to regulatory dispute without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Protect consumers first while asking larger firms to absorb part of the cost. (Economy -11, Public Support -9).",
+        "M": 7,
+        "E": -11,
+        "P": -9,
+        "D": 7
+      },
+      "2": {
+        "text": "Release emergency funding but attach public reporting requirements. (Military -6, Economy -12).",
+        "M": -6,
+        "E": -12,
+        "P": 7,
+        "D": 5
+      },
+      "3": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Economy -12, Diplomacy -7).",
+        "M": 4,
+        "E": -12,
+        "P": 7,
+        "D": -7
+      }
+    },
+    "Small Businesses — Infrastructure Plan": {
+      "rating": 3,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to infrastructure plan without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Economy -11, Public Support -8).",
+        "M": 7,
+        "E": -11,
+        "P": -8,
+        "D": 8
+      },
+      "2": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -8, Diplomacy -9).",
+        "M": 7,
+        "E": -8,
+        "P": 6,
+        "D": -9
+      },
+      "3": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Military -7, Economy -9).",
+        "M": -7,
+        "E": -9,
+        "P": 5,
+        "D": 5
+      }
+    },
+    "Small Businesses — Market Shock": {
+      "rating": 1,
+      "text": "Small Businesses is now a national priority. The situation has escalated and the government must respond to market shock without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Economy -8, Public Support -8).",
+        "M": 7,
+        "E": -8,
+        "P": -8,
+        "D": 7
+      },
+      "2": {
+        "text": "Freeze new spending and negotiate a slower, more predictable rollout. (Economy -11, Diplomacy -8).",
+        "M": 7,
+        "E": -11,
+        "P": 4,
+        "D": -8
+      },
+      "3": {
+        "text": "Release emergency funding but attach public reporting requirements. (Military -10, Economy -10).",
+        "M": -10,
+        "E": -10,
+        "P": 8,
+        "D": 7
+      }
+    },
+    "National Railways — Tax Reform Debate": {
+      "rating": 2,
+      "text": "National Railways is now a national priority. A proposed reform could help in the long term but create immediate winners and losers. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Use a limited subsidy now and phase out support as conditions improve. (Military -10, Economy -11).",
+        "M": -10,
+        "E": -11,
+        "P": 8,
+        "D": 6
+      },
+      "2": {
+        "text": "Redirect funds to protect essential supplies and prevent a wider disruption. (Economy -11, Public Support -10).",
+        "M": 6,
+        "E": -11,
+        "P": -10,
+        "D": 8
+      },
+      "3": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -12, Diplomacy -7).",
+        "M": 4,
+        "E": -12,
+        "P": 6,
+        "D": -7
+      }
+    },
+    "National Railways — Investment Proposal": {
+      "rating": 3,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to investment proposal without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Military -8, Economy -12).",
+        "M": -8,
+        "E": -12,
+        "P": 8,
+        "D": 6
+      },
+      "2": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Economy -10, Diplomacy -7).",
+        "M": 4,
+        "E": -10,
+        "P": 7,
+        "D": -7
+      },
+      "3": {
+        "text": "Prioritize jobs and supply chains, accepting a short-term budget strain. (Economy -12, Public Support -9).",
+        "M": 5,
+        "E": -12,
+        "P": -9,
+        "D": 8
+      }
+    },
+    "National Railways — Supply Shortage": {
+      "rating": 1,
+      "text": "National Railways is now a national priority. A shortage is spreading and each response shifts costs onto another group. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -9, Public Support -9).",
+        "M": 5,
+        "E": -9,
+        "P": -9,
+        "D": 5
+      },
+      "2": {
+        "text": "Release emergency funding but attach public reporting requirements. (Military -9, Economy -9).",
+        "M": -9,
+        "E": -9,
+        "P": 7,
+        "D": 7
+      },
+      "3": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Economy -12, Diplomacy -6).",
+        "M": 7,
+        "E": -12,
+        "P": 8,
+        "D": -6
+      }
+    },
+    "National Railways — Price Surge": {
+      "rating": 2,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to price surge without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Support small businesses while requiring them to meet clear conditions. (Economy -12, Public Support -9).",
+        "M": 8,
+        "E": -12,
+        "P": -9,
+        "D": 7
+      },
+      "2": {
+        "text": "Delay the full reform and test a smaller version in one region. (Economy -9, Diplomacy -10).",
+        "M": 5,
+        "E": -9,
+        "P": 6,
+        "D": -10
+      },
+      "3": {
+        "text": "Protect consumers first while asking larger firms to absorb part of the cost. (Military -10, Economy -11).",
+        "M": -10,
+        "E": -11,
+        "P": 5,
+        "D": 6
+      }
+    },
+    "National Railways — Jobs Report": {
+      "rating": 3,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to jobs report without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Freeze new spending and negotiate a slower, more predictable rollout. (Economy -10, Public Support -9).",
+        "M": 5,
+        "E": -10,
+        "P": -9,
+        "D": 6
+      },
+      "2": {
+        "text": "Use a limited subsidy now and phase out support as conditions improve. (Military -6, Economy -9).",
+        "M": -6,
+        "E": -9,
+        "P": 4,
+        "D": 7
+      },
+      "3": {
+        "text": "Introduce a temporary tax adjustment with a strict review date. (Economy -10, Diplomacy -10).",
+        "M": 4,
+        "E": -10,
+        "P": 6,
+        "D": -10
+      }
+    },
+    "National Railways — Budget Review": {
+      "rating": 1,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to budget review without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Delay the full reform and test a smaller version in one region. (Economy -10, Diplomacy -7).",
+        "M": 5,
+        "E": -10,
+        "P": 8,
+        "D": -7
+      },
+      "2": {
+        "text": "Redirect funds to protect essential supplies and prevent a wider disruption. (Economy -10, Public Support -9).",
+        "M": 4,
+        "E": -10,
+        "P": -9,
+        "D": 5
+      },
+      "3": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 5,
+        "D": 8
+      }
+    },
+    "National Railways — Export Opportunity": {
+      "rating": 2,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to export opportunity without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Release emergency funding but attach public reporting requirements. (Economy -8, Diplomacy -9).",
+        "M": 7,
+        "E": -8,
+        "P": 7,
+        "D": -9
+      },
+      "2": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Economy -9, Public Support -7).",
+        "M": 7,
+        "E": -9,
+        "P": -7,
+        "D": 4
+      },
+      "3": {
+        "text": "Delay the full reform and test a smaller version in one region. (Military -8, Economy -11).",
+        "M": -8,
+        "E": -11,
+        "P": 7,
+        "D": 5
+      }
+    },
+    "National Railways — Regulatory Dispute": {
+      "rating": 3,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to regulatory dispute without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Economy -12, Public Support -8).",
+        "M": 7,
+        "E": -12,
+        "P": -8,
+        "D": 7
+      },
+      "2": {
+        "text": "Delay the full reform and test a smaller version in one region. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 7,
+        "D": 5
+      },
+      "3": {
+        "text": "Use a limited subsidy now and phase out support as conditions improve. (Economy -9, Diplomacy -6).",
+        "M": 8,
+        "E": -9,
+        "P": 7,
+        "D": -6
+      }
+    },
+    "National Railways — Infrastructure Plan": {
+      "rating": 1,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to infrastructure plan without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Negotiate shared costs with local authorities and industry groups. (Economy -11, Public Support -6).",
+        "M": 7,
+        "E": -11,
+        "P": -6,
+        "D": 6
+      },
+      "2": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -11, Diplomacy -8).",
+        "M": 8,
+        "E": -11,
+        "P": 4,
+        "D": -8
+      },
+      "3": {
+        "text": "Introduce a temporary tax adjustment with a strict review date. (Military -9, Economy -11).",
+        "M": -9,
+        "E": -11,
+        "P": 7,
+        "D": 5
+      }
+    },
+    "National Railways — Market Shock": {
+      "rating": 2,
+      "text": "National Railways is now a national priority. The situation has escalated and the government must respond to market shock without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Release emergency funding but attach public reporting requirements. (Economy -12, Public Support -10).",
+        "M": 5,
+        "E": -12,
+        "P": -10,
+        "D": 6
+      },
+      "2": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -12, Diplomacy -10).",
+        "M": 7,
+        "E": -12,
+        "P": 8,
+        "D": -10
+      },
+      "3": {
+        "text": "Delay the full reform and test a smaller version in one region. (Military -10, Economy -10).",
+        "M": -10,
+        "E": -10,
+        "P": 6,
+        "D": 6
+      }
+    },
+    "Agriculture Sector — Tax Reform Debate": {
+      "rating": 3,
+      "text": "Agriculture Sector is now a national priority. A proposed reform could help in the long term but create immediate winners and losers. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Freeze new spending and negotiate a slower, more predictable rollout. (Economy -9, Diplomacy -8).",
+        "M": 6,
+        "E": -9,
+        "P": 8,
+        "D": -8
+      },
+      "2": {
+        "text": "Protect consumers first while asking larger firms to absorb part of the cost. (Military -8, Economy -9).",
+        "M": -8,
+        "E": -9,
+        "P": 7,
+        "D": 6
+      },
+      "3": {
+        "text": "Offer targeted relief to the most affected firms and households. (Economy -12, Public Support -7).",
+        "M": 8,
+        "E": -12,
+        "P": -7,
+        "D": 4
+      }
+    },
+    "Agriculture Sector — Investment Proposal": {
+      "rating": 1,
+      "text": "Agriculture Sector is now a national priority. The situation has escalated and the government must respond to investment proposal without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Release emergency funding but attach public reporting requirements. (Economy -10, Diplomacy -10).",
+        "M": 5,
+        "E": -10,
+        "P": 5,
+        "D": -10
+      },
+      "2": {
+        "text": "Offer targeted relief to the most affected firms and households. (Military -10, Economy -11).",
+        "M": -10,
+        "E": -11,
+        "P": 5,
+        "D": 5
+      },
+      "3": {
+        "text": "Prioritize jobs and supply chains, accepting a short-term budget strain. (Economy -10, Public Support -10).",
+        "M": 6,
+        "E": -10,
+        "P": -10,
+        "D": 7
+      }
+    },
+    "Agriculture Sector — Supply Shortage": {
+      "rating": 2,
+      "text": "Agriculture Sector is now a national priority. A shortage is spreading and each response shifts costs onto another group. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Economy -10, Diplomacy -6).",
+        "M": 5,
+        "E": -10,
+        "P": 5,
+        "D": -6
+      },
+      "2": {
+        "text": "Support small businesses while requiring them to meet clear conditions. (Economy -10, Public Support -7).",
+        "M": 7,
+        "E": -10,
+        "P": -7,
+        "D": 5
+      },
+      "3": {
+        "text": "Redirect funds to protect essential supplies and prevent a wider disruption. (Military -8, Economy -11).",
+        "M": -8,
+        "E": -11,
+        "P": 5,
+        "D": 6
+      }
+    },
+    "Agriculture Sector — Price Surge": {
+      "rating": 3,
+      "text": "Agriculture Sector is now a national priority. The situation has escalated and the government must respond to price surge without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Release emergency funding but attach public reporting requirements. (Economy -12, Diplomacy -10).",
+        "M": 7,
+        "E": -12,
+        "P": 5,
+        "D": -10
+      },
+      "2": {
+        "text": "Prioritize jobs and supply chains, accepting a short-term budget strain. (Economy -12, Public Support -9).",
+        "M": 7,
+        "E": -12,
+        "P": -9,
+        "D": 5
+      },
+      "3": {
+        "text": "Support small businesses while requiring them to meet clear conditions. (Military -7, Economy -12).",
+        "M": -7,
+        "E": -12,
+        "P": 5,
+        "D": 5
+      }
+    },
+    "Agriculture Sector — Jobs Report": {
+      "rating": 1,
+      "text": "Agriculture Sector is now a national priority. The situation has escalated and the government must respond to jobs report without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Delay the full reform and test a smaller version in one region. (Economy -8, Diplomacy -7).",
+        "M": 6,
+        "E": -8,
+        "P": 6,
+        "D": -7
+      },
+      "2": {
+        "text": "Cut a lower-priority programme to fund immediate economic relief. (Military -6, Economy -10).",
+        "M": -6,
+        "E": -10,
+        "P": 7,
+        "D": 4
+      },
+      "3": {
+        "text": "Support small businesses while requiring them to meet clear conditions. (Economy -12, Public Support -10).",
+        "M": 6,
+        "E": -12,
+        "P": -10,
+        "D": 6
+      }
+    }
+  },
+  "public": {
+    "Public Hospitals — Nationwide Petition": {
+      "rating": 1,
+      "text": "Public Hospitals is now a national priority. A nationwide petition has turned the issue into a test of government credibility. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Prioritize vulnerable communities and explain the trade-offs to other groups. (Economy -10, Public Support -10).",
+        "M": 5,
+        "E": -10,
+        "P": -10,
+        "D": 4
+      },
+      "2": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Military -10, Public Support -12).",
+        "M": -10,
+        "E": 5,
+        "P": -12,
+        "D": 5
+      },
+      "3": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Public Support -9, Diplomacy -10).",
+        "M": 4,
+        "E": 6,
+        "P": -9,
+        "D": -10
+      }
+    },
+    "Public Hospitals — Service Review": {
+      "rating": 2,
+      "text": "Public Hospitals is now a national priority. A review has found gaps in delivery, but fixing them will strain other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Open a public review and accept a slower response in exchange for transparency. (Public Support -9, Diplomacy -9).",
+        "M": 5,
+        "E": 5,
+        "P": -9,
+        "D": -9
+      },
+      "2": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Military -6, Public Support -11).",
+        "M": -6,
+        "E": 6,
+        "P": -11,
+        "D": 5
+      },
+      "3": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Economy -6, Public Support -8).",
+        "M": 7,
+        "E": -6,
+        "P": -8,
+        "D": 4
+      }
+    },
+    "Public Hospitals — Budget Disagreement": {
+      "rating": 3,
+      "text": "Public Hospitals is now a national priority. Your cabinet disagrees on how to divide limited resources. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Public Support -10, Diplomacy -7).",
+        "M": 6,
+        "E": 8,
+        "P": -10,
+        "D": -7
+      },
+      "2": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Economy -7, Public Support -9).",
+        "M": 6,
+        "E": -7,
+        "P": -9,
+        "D": 6
+      },
+      "3": {
+        "text": "Ask local councils to test solutions before committing nationwide. (Military -7, Public Support -12).",
+        "M": -7,
+        "E": 6,
+        "P": -12,
+        "D": 7
+      }
+    },
+    "Public Hospitals — Community Campaign": {
+      "rating": 1,
+      "text": "Public Hospitals is now a national priority. Organized community groups are demanding action and a visible commitment. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask local councils to test solutions before committing nationwide. (Public Support -8, Diplomacy -8).",
+        "M": 7,
+        "E": 8,
+        "P": -8,
+        "D": -8
+      },
+      "2": {
+        "text": "Prioritize vulnerable communities and explain the trade-offs to other groups. (Military -9, Public Support -9).",
+        "M": -9,
+        "E": 5,
+        "P": -9,
+        "D": 5
+      },
+      "3": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Economy -9, Public Support -12).",
+        "M": 4,
+        "E": -9,
+        "P": -12,
+        "D": 5
+      }
+    },
+    "Public Hospitals — Unexpected Shortfall": {
+      "rating": 2,
+      "text": "Public Hospitals is now a national priority. A sudden shortfall means the original plan can no longer be fully funded. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Economy -6, Public Support -12).",
+        "M": 5,
+        "E": -6,
+        "P": -12,
+        "D": 7
+      },
+      "2": {
+        "text": "Prioritize vulnerable communities and explain the trade-offs to other groups. (Public Support -8, Diplomacy -6).",
+        "M": 4,
+        "E": 6,
+        "P": -8,
+        "D": -6
+      },
+      "3": {
+        "text": "Open a public review and accept a slower response in exchange for transparency. (Military -9, Public Support -11).",
+        "M": -9,
+        "E": 7,
+        "P": -11,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Reform Proposal": {
+      "rating": 3,
+      "text": "Public Hospitals is now a national priority. The situation has escalated and the government must respond to reform proposal without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Public Support -11, Diplomacy -10).",
+        "M": 6,
+        "E": 6,
+        "P": -11,
+        "D": -10
+      },
+      "2": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Military -7, Public Support -8).",
+        "M": -7,
+        "E": 5,
+        "P": -8,
+        "D": 8
+      },
+      "3": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Economy -7, Public Support -10).",
+        "M": 4,
+        "E": -7,
+        "P": -10,
+        "D": 6
+      }
+    },
+    "Public Hospitals — Public Demonstration": {
+      "rating": 1,
+      "text": "Public Hospitals is now a national priority. The situation has escalated and the government must respond to public demonstration without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Fund the most urgent local need while postponing a broader promise. (Military -8, Public Support -11).",
+        "M": -8,
+        "E": 5,
+        "P": -11,
+        "D": 5
+      },
+      "2": {
+        "text": "Prioritize vulnerable communities and explain the trade-offs to other groups. (Economy -10, Public Support -8).",
+        "M": 5,
+        "E": -10,
+        "P": -8,
+        "D": 5
+      },
+      "3": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Public Support -9, Diplomacy -9).",
+        "M": 5,
+        "E": 5,
+        "P": -9,
+        "D": -9
+      }
+    },
+    "Public Hospitals — Media Investigation": {
+      "rating": 2,
+      "text": "Public Hospitals is now a national priority. A media investigation has raised questions that require a credible response. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Economy -9, Public Support -12).",
+        "M": 8,
+        "E": -9,
+        "P": -12,
+        "D": 7
+      },
+      "2": {
+        "text": "Launch a fast service improvement and explain which requests cannot be met yet. (Military -10, Public Support -11).",
+        "M": -10,
+        "E": 7,
+        "P": -11,
+        "D": 6
+      },
+      "3": {
+        "text": "Enforce the existing rules consistently, even if the decision is unpopular. (Public Support -8, Diplomacy -9).",
+        "M": 8,
+        "E": 4,
+        "P": -8,
+        "D": -9
+      }
+    },
+    "Public Hospitals — Local Emergency": {
+      "rating": 3,
+      "text": "Public Hospitals is now a national priority. A local emergency demands immediate action while national resources are stretched. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Public Support -11, Diplomacy -8).",
+        "M": 6,
+        "E": 7,
+        "P": -11,
+        "D": -8
+      },
+      "2": {
+        "text": "Fund the most urgent local need while postponing a broader promise. (Military -9, Public Support -8).",
+        "M": -9,
+        "E": 5,
+        "P": -8,
+        "D": 6
+      },
+      "3": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Economy -9, Public Support -11).",
+        "M": 5,
+        "E": -9,
+        "P": -11,
+        "D": 6
+      }
+    },
+    "Public Hospitals — Election Promise": {
+      "rating": 1,
+      "text": "Public Hospitals is now a national priority. An earlier promise is now due, but fulfilling it could damage another priority. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Economy -6, Public Support -11).",
+        "M": 4,
+        "E": -6,
+        "P": -11,
+        "D": 6
+      },
+      "2": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Military -6, Public Support -12).",
+        "M": -6,
+        "E": 5,
+        "P": -12,
+        "D": 4
+      },
+      "3": {
+        "text": "Launch a fast service improvement and explain which requests cannot be met yet. (Public Support -8, Diplomacy -7).",
+        "M": 7,
+        "E": 5,
+        "P": -8,
+        "D": -7
+      }
+    },
+    "School System — Nationwide Petition": {
+      "rating": 2,
+      "text": "School System is now a national priority. A nationwide petition has turned the issue into a test of government credibility. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask local councils to test solutions before committing nationwide. (Military -8, Public Support -10).",
+        "M": -8,
+        "E": 4,
+        "P": -10,
+        "D": 6
+      },
+      "2": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Economy -10, Public Support -9).",
+        "M": 7,
+        "E": -10,
+        "P": -9,
+        "D": 5
+      },
+      "3": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Public Support -11, Diplomacy -7).",
+        "M": 7,
+        "E": 5,
+        "P": -11,
+        "D": -7
+      }
+    },
+    "School System — Service Review": {
+      "rating": 3,
+      "text": "School System is now a national priority. A review has found gaps in delivery, but fixing them will strain other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Economy -10, Public Support -10).",
+        "M": 5,
+        "E": -10,
+        "P": -10,
+        "D": 6
+      },
+      "2": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Military -9, Public Support -11).",
+        "M": -9,
+        "E": 8,
+        "P": -11,
+        "D": 5
+      },
+      "3": {
+        "text": "Fund the most urgent local need while postponing a broader promise. (Public Support -10, Diplomacy -10).",
+        "M": 6,
+        "E": 6,
+        "P": -10,
+        "D": -10
+      }
+    },
+    "School System — Budget Disagreement": {
+      "rating": 1,
+      "text": "School System is now a national priority. Your cabinet disagrees on how to divide limited resources. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Public Support -8, Diplomacy -8).",
+        "M": 4,
+        "E": 7,
+        "P": -8,
+        "D": -8
+      },
+      "2": {
+        "text": "Enforce the existing rules consistently, even if the decision is unpopular. (Military -8, Public Support -11).",
+        "M": -8,
+        "E": 5,
+        "P": -11,
+        "D": 7
+      },
+      "3": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Economy -9, Public Support -10).",
+        "M": 6,
+        "E": -9,
+        "P": -10,
+        "D": 5
+      }
+    },
+    "School System — Community Campaign": {
+      "rating": 2,
+      "text": "School System is now a national priority. Organized community groups are demanding action and a visible commitment. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Public Support -9, Diplomacy -10).",
+        "M": 5,
+        "E": 7,
+        "P": -9,
+        "D": -10
+      },
+      "2": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Military -7, Public Support -12).",
+        "M": -7,
+        "E": 4,
+        "P": -12,
+        "D": 8
+      },
+      "3": {
+        "text": "Open a public review and accept a slower response in exchange for transparency. (Economy -9, Public Support -12).",
+        "M": 5,
+        "E": -9,
+        "P": -12,
+        "D": 4
+      }
+    },
+    "School System — Unexpected Shortfall": {
+      "rating": 3,
+      "text": "School System is now a national priority. A sudden shortfall means the original plan can no longer be fully funded. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask local councils to test solutions before committing nationwide. (Economy -10, Public Support -12).",
+        "M": 7,
+        "E": -10,
+        "P": -12,
+        "D": 6
+      },
+      "2": {
+        "text": "Launch a fast service improvement and explain which requests cannot be met yet. (Public Support -11, Diplomacy -8).",
+        "M": 6,
+        "E": 5,
+        "P": -11,
+        "D": -8
+      },
+      "3": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Military -6, Public Support -10).",
+        "M": -6,
+        "E": 8,
+        "P": -10,
+        "D": 6
+      }
+    },
+    "School System — Reform Proposal": {
+      "rating": 1,
+      "text": "School System is now a national priority. The situation has escalated and the government must respond to reform proposal without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Prioritize vulnerable communities and explain the trade-offs to other groups. (Economy -6, Public Support -10).",
+        "M": 7,
+        "E": -6,
+        "P": -10,
+        "D": 7
+      },
+      "2": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Military -7, Public Support -10).",
+        "M": -7,
+        "E": 5,
+        "P": -10,
+        "D": 6
+      },
+      "3": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Public Support -12, Diplomacy -7).",
+        "M": 8,
+        "E": 4,
+        "P": -12,
+        "D": -7
+      }
+    },
+    "School System — Public Demonstration": {
+      "rating": 2,
+      "text": "School System is now a national priority. The situation has escalated and the government must respond to public demonstration without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Public Support -11, Diplomacy -6).",
+        "M": 6,
+        "E": 6,
+        "P": -11,
+        "D": -6
+      },
+      "2": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Economy -9, Public Support -8).",
+        "M": 6,
+        "E": -9,
+        "P": -8,
+        "D": 5
+      },
+      "3": {
+        "text": "Ask local councils to test solutions before committing nationwide. (Military -10, Public Support -8).",
+        "M": -10,
+        "E": 5,
+        "P": -8,
+        "D": 8
+      }
+    },
+    "School System — Media Investigation": {
+      "rating": 3,
+      "text": "School System is now a national priority. A media investigation has raised questions that require a credible response. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Prioritize vulnerable communities and explain the trade-offs to other groups. (Public Support -10, Diplomacy -10).",
+        "M": 7,
+        "E": 7,
+        "P": -10,
+        "D": -10
+      },
+      "2": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Economy -6, Public Support -8).",
+        "M": 7,
+        "E": -6,
+        "P": -8,
+        "D": 6
+      },
+      "3": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Military -8, Public Support -11).",
+        "M": -8,
+        "E": 7,
+        "P": -11,
+        "D": 7
+      }
+    },
+    "School System — Local Emergency": {
+      "rating": 1,
+      "text": "School System is now a national priority. A local emergency demands immediate action while national resources are stretched. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Military -10, Public Support -10).",
+        "M": -10,
+        "E": 5,
+        "P": -10,
+        "D": 5
+      },
+      "2": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Public Support -12, Diplomacy -10).",
+        "M": 5,
+        "E": 5,
+        "P": -12,
+        "D": -10
+      },
+      "3": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Economy -7, Public Support -11).",
+        "M": 8,
+        "E": -7,
+        "P": -11,
+        "D": 5
+      }
+    },
+    "School System — Election Promise": {
+      "rating": 2,
+      "text": "School System is now a national priority. An earlier promise is now due, but fulfilling it could damage another priority. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Economy -8, Public Support -11).",
+        "M": 8,
+        "E": -8,
+        "P": -11,
+        "D": 6
+      },
+      "2": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Public Support -10, Diplomacy -7).",
+        "M": 8,
+        "E": 4,
+        "P": -10,
+        "D": -7
+      },
+      "3": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Military -7, Public Support -8).",
+        "M": -7,
+        "E": 7,
+        "P": -8,
+        "D": 8
+      }
+    },
+    "City Transport — Nationwide Petition": {
+      "rating": 3,
+      "text": "City Transport is now a national priority. A nationwide petition has turned the issue into a test of government credibility. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Economy -10, Public Support -10).",
+        "M": 7,
+        "E": -10,
+        "P": -10,
+        "D": 5
+      },
+      "2": {
+        "text": "Fund the most urgent local need while postponing a broader promise. (Public Support -11, Diplomacy -9).",
+        "M": 7,
+        "E": 8,
+        "P": -11,
+        "D": -9
+      },
+      "3": {
+        "text": "Address the most visible community concern first, even if other groups must wait. (Military -7, Public Support -11).",
+        "M": -7,
+        "E": 5,
+        "P": -11,
+        "D": 4
+      }
+    },
+    "City Transport — Service Review": {
+      "rating": 1,
+      "text": "City Transport is now a national priority. A review has found gaps in delivery, but fixing them will strain other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask local councils to test solutions before committing nationwide. (Economy -8, Public Support -8).",
+        "M": 6,
+        "E": -8,
+        "P": -8,
+        "D": 8
+      },
+      "2": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Military -10, Public Support -9).",
+        "M": -10,
+        "E": 5,
+        "P": -9,
+        "D": 7
+      },
+      "3": {
+        "text": "Offer a limited compromise rather than promise more than the budget can deliver. (Public Support -12, Diplomacy -9).",
+        "M": 4,
+        "E": 5,
+        "P": -12,
+        "D": -9
+      }
+    },
+    "City Transport — Budget Disagreement": {
+      "rating": 2,
+      "text": "City Transport is now a national priority. Your cabinet disagrees on how to divide limited resources. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Enforce the existing rules consistently, even if the decision is unpopular. (Military -9, Public Support -8).",
+        "M": -9,
+        "E": 7,
+        "P": -8,
+        "D": 7
+      },
+      "2": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Economy -10, Public Support -12).",
+        "M": 7,
+        "E": -10,
+        "P": -12,
+        "D": 6
+      },
+      "3": {
+        "text": "Improve frontline services while tightening checks on how funds are used. (Public Support -12, Diplomacy -8).",
+        "M": 7,
+        "E": 6,
+        "P": -12,
+        "D": -8
+      }
+    },
+    "City Transport — Community Campaign": {
+      "rating": 3,
+      "text": "City Transport is now a national priority. Organized community groups are demanding action and a visible commitment. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Invite public feedback but keep a firm deadline for the final decision. (Economy -8, Public Support -10).",
+        "M": 7,
+        "E": -8,
+        "P": -10,
+        "D": 6
+      },
+      "2": {
+        "text": "Enforce the existing rules consistently, even if the decision is unpopular. (Military -8, Public Support -10).",
+        "M": -8,
+        "E": 5,
+        "P": -10,
+        "D": 7
+      },
+      "3": {
+        "text": "Fund the most urgent local need while postponing a broader promise. (Public Support -11, Diplomacy -7).",
+        "M": 5,
+        "E": 6,
+        "P": -11,
+        "D": -7
+      }
+    },
+    "City Transport — Unexpected Shortfall": {
+      "rating": 1,
+      "text": "City Transport is now a national priority. A sudden shortfall means the original plan can no longer be fully funded. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Meet community representatives and publish a timetable with measurable targets. (Public Support -10, Diplomacy -6).",
+        "M": 4,
+        "E": 8,
+        "P": -10,
+        "D": -6
+      },
+      "2": {
+        "text": "Launch a fast service improvement and explain which requests cannot be met yet. (Military -10, Public Support -9).",
+        "M": -10,
+        "E": 7,
+        "P": -9,
+        "D": 6
+      },
+      "3": {
+        "text": "Publish the evidence behind the decision, even if it exposes earlier mistakes. (Economy -8, Public Support -12).",
+        "M": 7,
+        "E": -8,
+        "P": -12,
+        "D": 8
+      }
+    }
+  },
+  "diplomacy": {
+    "Neighbouring State — Summit Invitation": {
+      "rating": 1,
+      "text": "Neighbouring State is now a national priority. An invitation to high-level talks creates an opportunity but also a risk of overcommitment. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Pause the most sensitive part of the talks and negotiate smaller steps first. (Public Support -6, Diplomacy -9).",
+        "M": 6,
+        "E": 6,
+        "P": -6,
+        "D": -9
+      },
+      "2": {
+        "text": "Issue a firm public position while keeping a private channel open. (Economy -9, Diplomacy -10).",
+        "M": 8,
+        "E": -9,
+        "P": 6,
+        "D": -10
+      },
+      "3": {
+        "text": "Host a summit with a clear agenda and a deadline for follow-up. (Military -9, Diplomacy -11).",
+        "M": -9,
+        "E": 6,
+        "P": 5,
+        "D": -11
+      }
+    },
+    "Neighbouring State — Trade Disagreement": {
+      "rating": 2,
+      "text": "Neighbouring State is now a national priority. The situation has escalated and the government must respond to trade disagreement without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Economy -8, Diplomacy -8).",
+        "M": 7,
+        "E": -8,
+        "P": 6,
+        "D": -8
+      },
+      "2": {
+        "text": "Prioritize domestic readiness while offering a limited diplomatic concession. (Military -7, Diplomacy -11).",
+        "M": -7,
+        "E": 7,
+        "P": 5,
+        "D": -11
+      },
+      "3": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Public Support -6, Diplomacy -12).",
+        "M": 7,
+        "E": 6,
+        "P": -6,
+        "D": -12
+      }
+    },
+    "Neighbouring State — Peace Proposal": {
+      "rating": 3,
+      "text": "Neighbouring State is now a national priority. A peace proposal could reduce tensions, but the terms carry financial and political costs. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Pause the most sensitive part of the talks and negotiate smaller steps first. (Economy -7, Diplomacy -10).",
+        "M": 6,
+        "E": -7,
+        "P": 7,
+        "D": -10
+      },
+      "2": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Military -6, Diplomacy -9).",
+        "M": -6,
+        "E": 5,
+        "P": 5,
+        "D": -9
+      },
+      "3": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Public Support -8, Diplomacy -9).",
+        "M": 7,
+        "E": 7,
+        "P": -8,
+        "D": -9
+      }
+    },
+    "Neighbouring State — Sanctions Warning": {
+      "rating": 1,
+      "text": "Neighbouring State is now a national priority. A warning of sanctions threatens trade and puts pressure on your negotiating position. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Coordinate with regional partners but avoid making promises you cannot guarantee. (Military -7, Diplomacy -12).",
+        "M": -7,
+        "E": 7,
+        "P": 4,
+        "D": -12
+      },
+      "2": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Public Support -9, Diplomacy -8).",
+        "M": 6,
+        "E": 7,
+        "P": -9,
+        "D": -8
+      },
+      "3": {
+        "text": "Share the cost of a joint response in exchange for clearer guarantees. (Economy -6, Diplomacy -8).",
+        "M": 7,
+        "E": -6,
+        "P": 6,
+        "D": -8
+      }
+    },
+    "Neighbouring State — Joint Research Offer": {
+      "rating": 2,
+      "text": "Neighbouring State is now a national priority. A joint initiative offers long-term benefits but requires immediate concessions. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Military -6, Diplomacy -8).",
+        "M": -6,
+        "E": 7,
+        "P": 7,
+        "D": -8
+      },
+      "2": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Public Support -7, Diplomacy -8).",
+        "M": 5,
+        "E": 6,
+        "P": -7,
+        "D": -8
+      },
+      "3": {
+        "text": "Prioritize domestic readiness while offering a limited diplomatic concession. (Economy -9, Diplomacy -8).",
+        "M": 6,
+        "E": -9,
+        "P": 5,
+        "D": -8
+      }
+    },
+    "Neighbouring State — Border Consultation": {
+      "rating": 3,
+      "text": "Neighbouring State is now a national priority. Officials have requested talks while pressure is rising along the border. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Public Support -6, Diplomacy -12).",
+        "M": 6,
+        "E": 8,
+        "P": -6,
+        "D": -12
+      },
+      "2": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Military -9, Diplomacy -10).",
+        "M": -9,
+        "E": 6,
+        "P": 6,
+        "D": -10
+      },
+      "3": {
+        "text": "Prioritize domestic readiness while offering a limited diplomatic concession. (Economy -6, Diplomacy -9).",
+        "M": 6,
+        "E": -6,
+        "P": 6,
+        "D": -9
+      }
+    },
+    "Neighbouring State — Emergency Appeal": {
+      "rating": 1,
+      "text": "Neighbouring State is now a national priority. An urgent appeal requires a response before the full consequences are clear. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Public Support -9, Diplomacy -10).",
+        "M": 7,
+        "E": 6,
+        "P": -9,
+        "D": -10
+      },
+      "2": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Military -10, Diplomacy -11).",
+        "M": -10,
+        "E": 6,
+        "P": 7,
+        "D": -11
+      },
+      "3": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Economy -8, Diplomacy -10).",
+        "M": 8,
+        "E": -8,
+        "P": 4,
+        "D": -10
+      }
+    },
+    "Neighbouring State — Treaty Review": {
+      "rating": 2,
+      "text": "Neighbouring State is now a national priority. A treaty review could protect future interests but reopen a sensitive dispute. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Keep negotiations quiet until the main risks and obligations are understood. (Economy -7, Diplomacy -8).",
+        "M": 6,
+        "E": -7,
+        "P": 7,
+        "D": -8
+      },
+      "2": {
+        "text": "Coordinate with regional partners but avoid making promises you cannot guarantee. (Military -7, Diplomacy -9).",
+        "M": -7,
+        "E": 7,
+        "P": 6,
+        "D": -9
+      },
+      "3": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Public Support -8, Diplomacy -9).",
+        "M": 6,
+        "E": 7,
+        "P": -8,
+        "D": -9
+      }
+    },
+    "Neighbouring State — Leadership Transition": {
+      "rating": 3,
+      "text": "Neighbouring State is now a national priority. A change in leadership has created uncertainty about commitments and next steps. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Public Support -10, Diplomacy -12).",
+        "M": 7,
+        "E": 6,
+        "P": -10,
+        "D": -12
+      },
+      "2": {
+        "text": "Share the cost of a joint response in exchange for clearer guarantees. (Military -7, Diplomacy -12).",
+        "M": -7,
+        "E": 8,
+        "P": 5,
+        "D": -12
+      },
+      "3": {
+        "text": "Coordinate with regional partners but avoid making promises you cannot guarantee. (Economy -9, Diplomacy -11).",
+        "M": 5,
+        "E": -9,
+        "P": 6,
+        "D": -11
+      }
+    },
+    "Neighbouring State — Public Statement": {
+      "rating": 1,
+      "text": "Neighbouring State is now a national priority. A public statement is expected, and silence may be interpreted as weakness. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Accept a narrow compromise to prevent the dispute from spreading. (Public Support -6, Diplomacy -12).",
+        "M": 8,
+        "E": 5,
+        "P": -6,
+        "D": -12
+      },
+      "2": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Military -10, Diplomacy -10).",
+        "M": -10,
+        "E": 4,
+        "P": 7,
+        "D": -10
+      },
+      "3": {
+        "text": "Keep negotiations quiet until the main risks and obligations are understood. (Economy -9, Diplomacy -8).",
+        "M": 6,
+        "E": -9,
+        "P": 7,
+        "D": -8
+      }
+    },
+    "Regional Union — Summit Invitation": {
+      "rating": 2,
+      "text": "Regional Union is now a national priority. An invitation to high-level talks creates an opportunity but also a risk of overcommitment. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Economy -7, Diplomacy -9).",
+        "M": 6,
+        "E": -7,
+        "P": 7,
+        "D": -9
+      },
+      "2": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Public Support -9, Diplomacy -8).",
+        "M": 5,
+        "E": 7,
+        "P": -9,
+        "D": -8
+      },
+      "3": {
+        "text": "Issue a firm public position while keeping a private channel open. (Military -6, Diplomacy -9).",
+        "M": -6,
+        "E": 7,
+        "P": 4,
+        "D": -9
+      }
+    },
+    "Regional Union — Trade Disagreement": {
+      "rating": 3,
+      "text": "Regional Union is now a national priority. The situation has escalated and the government must respond to trade disagreement without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Public Support -9, Diplomacy -12).",
+        "M": 7,
+        "E": 5,
+        "P": -9,
+        "D": -12
+      },
+      "2": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Economy -6, Diplomacy -12).",
+        "M": 7,
+        "E": -6,
+        "P": 8,
+        "D": -12
+      },
+      "3": {
+        "text": "Issue a firm public position while keeping a private channel open. (Military -10, Diplomacy -12).",
+        "M": -10,
+        "E": 7,
+        "P": 6,
+        "D": -12
+      }
+    },
+    "Regional Union — Peace Proposal": {
+      "rating": 1,
+      "text": "Regional Union is now a national priority. A peace proposal could reduce tensions, but the terms carry financial and political costs. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Military -7, Diplomacy -12).",
+        "M": -7,
+        "E": 6,
+        "P": 6,
+        "D": -12
+      },
+      "2": {
+        "text": "Host a summit with a clear agenda and a deadline for follow-up. (Public Support -7, Diplomacy -12).",
+        "M": 5,
+        "E": 5,
+        "P": -7,
+        "D": -12
+      },
+      "3": {
+        "text": "Share the cost of a joint response in exchange for clearer guarantees. (Economy -10, Diplomacy -11).",
+        "M": 5,
+        "E": -10,
+        "P": 5,
+        "D": -11
+      }
+    },
+    "Regional Union — Sanctions Warning": {
+      "rating": 2,
+      "text": "Regional Union is now a national priority. A warning of sanctions threatens trade and puts pressure on your negotiating position. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Issue a firm public position while keeping a private channel open. (Military -9, Diplomacy -12).",
+        "M": -9,
+        "E": 5,
+        "P": 8,
+        "D": -12
+      },
+      "2": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Public Support -10, Diplomacy -12).",
+        "M": 5,
+        "E": 5,
+        "P": -10,
+        "D": -12
+      },
+      "3": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Economy -6, Diplomacy -8).",
+        "M": 5,
+        "E": -6,
+        "P": 5,
+        "D": -8
+      }
+    },
+    "Regional Union — Joint Research Offer": {
+      "rating": 3,
+      "text": "Regional Union is now a national priority. A joint initiative offers long-term benefits but requires immediate concessions. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Host a summit with a clear agenda and a deadline for follow-up. (Public Support -10, Diplomacy -12).",
+        "M": 7,
+        "E": 7,
+        "P": -10,
+        "D": -12
+      },
+      "2": {
+        "text": "Coordinate with regional partners but avoid making promises you cannot guarantee. (Economy -9, Diplomacy -8).",
+        "M": 5,
+        "E": -9,
+        "P": 8,
+        "D": -8
+      },
+      "3": {
+        "text": "Accept a narrow compromise to prevent the dispute from spreading. (Military -10, Diplomacy -9).",
+        "M": -10,
+        "E": 5,
+        "P": 8,
+        "D": -9
+      }
+    },
+    "Regional Union — Border Consultation": {
+      "rating": 1,
+      "text": "Regional Union is now a national priority. Officials have requested talks while pressure is rising along the border. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Public Support -6, Diplomacy -9).",
+        "M": 4,
+        "E": 7,
+        "P": -6,
+        "D": -9
+      },
+      "2": {
+        "text": "Pause the most sensitive part of the talks and negotiate smaller steps first. (Military -10, Diplomacy -8).",
+        "M": -10,
+        "E": 7,
+        "P": 8,
+        "D": -8
+      },
+      "3": {
+        "text": "Issue a firm public position while keeping a private channel open. (Economy -6, Diplomacy -11).",
+        "M": 5,
+        "E": -6,
+        "P": 6,
+        "D": -11
+      }
+    },
+    "Regional Union — Emergency Appeal": {
+      "rating": 2,
+      "text": "Regional Union is now a national priority. An urgent appeal requires a response before the full consequences are clear. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Accept a narrow compromise to prevent the dispute from spreading. (Public Support -8, Diplomacy -10).",
+        "M": 5,
+        "E": 7,
+        "P": -8,
+        "D": -10
+      },
+      "2": {
+        "text": "Offer a phased agreement with checkpoints before making a larger commitment. (Economy -6, Diplomacy -11).",
+        "M": 8,
+        "E": -6,
+        "P": 7,
+        "D": -11
+      },
+      "3": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Military -9, Diplomacy -11).",
+        "M": -9,
+        "E": 4,
+        "P": 6,
+        "D": -11
+      }
+    },
+    "Regional Union — Treaty Review": {
+      "rating": 3,
+      "text": "Regional Union is now a national priority. A treaty review could protect future interests but reopen a sensitive dispute. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Share the cost of a joint response in exchange for clearer guarantees. (Military -10, Diplomacy -10).",
+        "M": -10,
+        "E": 5,
+        "P": 4,
+        "D": -10
+      },
+      "2": {
+        "text": "Issue a firm public position while keeping a private channel open. (Public Support -7, Diplomacy -9).",
+        "M": 4,
+        "E": 8,
+        "P": -7,
+        "D": -9
+      },
+      "3": {
+        "text": "Keep negotiations quiet until the main risks and obligations are understood. (Economy -9, Diplomacy -12).",
+        "M": 6,
+        "E": -9,
+        "P": 7,
+        "D": -12
+      }
+    },
+    "Regional Union — Leadership Transition": {
+      "rating": 1,
+      "text": "Regional Union is now a national priority. A change in leadership has created uncertainty about commitments and next steps. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Military -10, Diplomacy -8).",
+        "M": -10,
+        "E": 6,
+        "P": 7,
+        "D": -8
+      },
+      "2": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Economy -10, Diplomacy -11).",
+        "M": 6,
+        "E": -10,
+        "P": 7,
+        "D": -11
+      },
+      "3": {
+        "text": "Prioritize domestic readiness while offering a limited diplomatic concession. (Public Support -6, Diplomacy -11).",
+        "M": 7,
+        "E": 5,
+        "P": -6,
+        "D": -11
+      }
+    },
+    "Regional Union — Public Statement": {
+      "rating": 2,
+      "text": "Regional Union is now a national priority. A public statement is expected, and silence may be interpreted as weakness. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Coordinate with regional partners but avoid making promises you cannot guarantee. (Economy -6, Diplomacy -10).",
+        "M": 8,
+        "E": -6,
+        "P": 7,
+        "D": -10
+      },
+      "2": {
+        "text": "Prioritize domestic readiness while offering a limited diplomatic concession. (Military -6, Diplomacy -12).",
+        "M": -6,
+        "E": 6,
+        "P": 6,
+        "D": -12
+      },
+      "3": {
+        "text": "Accept a narrow compromise to prevent the dispute from spreading. (Public Support -7, Diplomacy -9).",
+        "M": 6,
+        "E": 6,
+        "P": -7,
+        "D": -9
+      }
+    },
+    "Major Trading Partner — Summit Invitation": {
+      "rating": 3,
+      "text": "Major Trading Partner is now a national priority. An invitation to high-level talks creates an opportunity but also a risk of overcommitment. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Pause the most sensitive part of the talks and negotiate smaller steps first. (Military -8, Diplomacy -9).",
+        "M": -8,
+        "E": 5,
+        "P": 5,
+        "D": -9
+      },
+      "2": {
+        "text": "Coordinate with regional partners but avoid making promises you cannot guarantee. (Public Support -8, Diplomacy -8).",
+        "M": 8,
+        "E": 7,
+        "P": -8,
+        "D": -8
+      },
+      "3": {
+        "text": "Accept a narrow compromise to prevent the dispute from spreading. (Economy -10, Diplomacy -10).",
+        "M": 5,
+        "E": -10,
+        "P": 6,
+        "D": -10
+      }
+    },
+    "Major Trading Partner — Trade Disagreement": {
+      "rating": 1,
+      "text": "Major Trading Partner is now a national priority. The situation has escalated and the government must respond to trade disagreement without destabilizing other priorities. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Accept a narrow compromise to prevent the dispute from spreading. (Public Support -6, Diplomacy -8).",
+        "M": 5,
+        "E": 4,
+        "P": -6,
+        "D": -8
+      },
+      "2": {
+        "text": "Pause the most sensitive part of the talks and negotiate smaller steps first. (Military -7, Diplomacy -9).",
+        "M": -7,
+        "E": 7,
+        "P": 4,
+        "D": -9
+      },
+      "3": {
+        "text": "Share the cost of a joint response in exchange for clearer guarantees. (Economy -9, Diplomacy -10).",
+        "M": 5,
+        "E": -9,
+        "P": 5,
+        "D": -10
+      }
+    },
+    "Major Trading Partner — Peace Proposal": {
+      "rating": 2,
+      "text": "Major Trading Partner is now a national priority. A peace proposal could reduce tensions, but the terms carry financial and political costs. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Keep negotiations quiet until the main risks and obligations are understood. (Economy -6, Diplomacy -11).",
+        "M": 6,
+        "E": -6,
+        "P": 5,
+        "D": -11
+      },
+      "2": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Military -7, Diplomacy -9).",
+        "M": -7,
+        "E": 7,
+        "P": 5,
+        "D": -9
+      },
+      "3": {
+        "text": "Open direct talks with a neutral mediator and keep the terms limited. (Public Support -10, Diplomacy -11).",
+        "M": 5,
+        "E": 8,
+        "P": -10,
+        "D": -11
+      }
+    },
+    "Major Trading Partner — Sanctions Warning": {
+      "rating": 3,
+      "text": "Major Trading Partner is now a national priority. A warning of sanctions threatens trade and puts pressure on your negotiating position. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Issue a firm public position while keeping a private channel open. (Economy -8, Diplomacy -8).",
+        "M": 6,
+        "E": -8,
+        "P": 8,
+        "D": -8
+      },
+      "2": {
+        "text": "Pause the most sensitive part of the talks and negotiate smaller steps first. (Military -9, Diplomacy -10).",
+        "M": -9,
+        "E": 7,
+        "P": 6,
+        "D": -10
+      },
+      "3": {
+        "text": "Ask for independent monitoring before agreeing to the proposed terms. (Public Support -9, Diplomacy -10).",
+        "M": 6,
+        "E": 7,
+        "P": -9,
+        "D": -10
+      }
+    },
+    "Major Trading Partner — Joint Research Offer": {
+      "rating": 1,
+      "text": "Major Trading Partner is now a national priority. A joint initiative offers long-term benefits but requires immediate concessions. Which response will limit the damage while protecting the country's long-term stability?",
+      "1": {
+        "text": "Prioritize domestic readiness while offering a limited diplomatic concession. (Economy -10, Diplomacy -8).",
+        "M": 5,
+        "E": -10,
+        "P": 5,
+        "D": -8
+      },
+      "2": {
+        "text": "Propose a temporary agreement that can be reviewed if conditions change. (Public Support -10, Diplomacy -9).",
+        "M": 7,
+        "E": 7,
+        "P": -10,
+        "D": -9
+      },
+      "3": {
+        "text": "Host a summit with a clear agenda and a deadline for follow-up. (Military -7, Diplomacy -11).",
+        "M": -7,
+        "E": 5,
+        "P": 6,
+        "D": -11
+      }
+    }
+  }
+}

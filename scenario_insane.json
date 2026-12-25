@@ -1,0 +1,2510 @@
+{
+  "military": {
+    "Border Patrol — Funding Dispute": {
+      "rating": 1,
+      "text": "Your defence officials report a new challenge involving border patrol. The immediate issue is: funding dispute.",
+      "1": {
+        "text": "Deploy a rapid-response unit.",
+        "M": 24,
+        "E": -14,
+        "P": 4,
+        "D": -14
+      },
+      "2": {
+        "text": "Open a hotline with the neighbouring government.",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Improve intelligence before escalating.",
+        "M": 12,
+        "E": -14,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "Border Patrol — Readiness Review": {
+      "rating": 2,
+      "text": "A review of border patrol has revealed a difficult decision for your government. The immediate issue is: readiness review.",
+      "1": {
+        "text": "Repair existing equipment first.",
+        "M": 20,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "2": {
+        "text": "Ask allies to share training resources.",
+        "M": 12,
+        "E": -4,
+        "P": 4,
+        "D": 28
+      },
+      "3": {
+        "text": "Redirect funds to essential services.",
+        "M": -21,
+        "E": 20,
+        "P": 12,
+        "D": -4
+      }
+    },
+    "Border Patrol — Equipment Shortage": {
+      "rating": 3,
+      "text": "The public and military leadership are debating the future of border patrol. The immediate issue is: equipment shortage.",
+      "1": {
+        "text": "Run a focused readiness exercise.",
+        "M": 32,
+        "E": -28,
+        "P": 4,
+        "D": -7
+      },
+      "2": {
+        "text": "Create a joint monitoring team.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Order an independent security review.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 8
+      }
+    },
+    "Border Patrol — Leadership Change": {
+      "rating": 1,
+      "text": "A sudden development has put border patrol under national attention. The immediate issue is: leadership change.",
+      "1": {
+        "text": "Improve pay to retain experienced personnel.",
+        "M": 16,
+        "E": -21,
+        "P": 12,
+        "D": -4
+      },
+      "2": {
+        "text": "Expand technical training for recruits.",
+        "M": 12,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "3": {
+        "text": "Reduce non-essential posts.",
+        "M": -14,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Border Patrol — Public Inquiry": {
+      "rating": 2,
+      "text": "Your advisers disagree about how to handle border patrol. The immediate issue is: public inquiry.",
+      "1": {
+        "text": "Strengthen military cyber defences.",
+        "M": 24,
+        "E": -21,
+        "P": 4,
+        "D": 8
+      },
+      "2": {
+        "text": "Share threat information with trusted partners.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": 28
+      },
+      "3": {
+        "text": "Patch urgent weaknesses after an audit.",
+        "M": 12,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Border Patrol — Unexpected Incident": {
+      "rating": 3,
+      "text": "Your defence officials report a new challenge involving border patrol. The immediate issue is: unexpected incident.",
+      "1": {
+        "text": "Deploy a rapid-response unit.",
+        "M": 40,
+        "E": -28,
+        "P": 4,
+        "D": -28
+      },
+      "2": {
+        "text": "Open a hotline with the neighbouring government.",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": 40
+      },
+      "3": {
+        "text": "Improve intelligence before escalating.",
+        "M": 20,
+        "E": -14,
+        "P": -4,
+        "D": 16
+      }
+    },
+    "Border Patrol — Modernisation Plan": {
+      "rating": 1,
+      "text": "A review of border patrol has revealed a difficult decision for your government. The immediate issue is: modernisation plan.",
+      "1": {
+        "text": "Repair existing equipment first.",
+        "M": 16,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "2": {
+        "text": "Ask allies to share training resources.",
+        "M": 8,
+        "E": -4,
+        "P": 4,
+        "D": 24
+      },
+      "3": {
+        "text": "Redirect funds to essential services.",
+        "M": -14,
+        "E": 16,
+        "P": 8,
+        "D": -4
+      }
+    },
+    "Border Patrol — Recruitment Drive": {
+      "rating": 2,
+      "text": "The public and military leadership are debating the future of border patrol. The immediate issue is: recruitment drive.",
+      "1": {
+        "text": "Run a focused readiness exercise.",
+        "M": 28,
+        "E": -21,
+        "P": 4,
+        "D": -7
+      },
+      "2": {
+        "text": "Create a joint monitoring team.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Order an independent security review.",
+        "M": -4,
+        "E": -7,
+        "P": 12,
+        "D": 8
+      }
+    },
+    "Border Patrol — Security Warning": {
+      "rating": 3,
+      "text": "A sudden development has put border patrol under national attention. The immediate issue is: security warning.",
+      "1": {
+        "text": "Improve pay to retain experienced personnel.",
+        "M": 24,
+        "E": -35,
+        "P": 20,
+        "D": -4
+      },
+      "2": {
+        "text": "Expand technical training for recruits.",
+        "M": 20,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "3": {
+        "text": "Reduce non-essential posts.",
+        "M": -14,
+        "E": 16,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Border Patrol — International Request": {
+      "rating": 1,
+      "text": "Your advisers disagree about how to handle border patrol. The immediate issue is: international request.",
+      "1": {
+        "text": "Strengthen military cyber defences.",
+        "M": 20,
+        "E": -14,
+        "P": 4,
+        "D": 8
+      },
+      "2": {
+        "text": "Share threat information with trusted partners.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": 24
+      },
+      "3": {
+        "text": "Patch urgent weaknesses after an audit.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Naval Fleet — Funding Dispute": {
+      "rating": 2,
+      "text": "Your defence officials report a new challenge involving naval fleet. The immediate issue is: funding dispute.",
+      "1": {
+        "text": "Deploy a rapid-response unit.",
+        "M": 32,
+        "E": -21,
+        "P": 4,
+        "D": -21
+      },
+      "2": {
+        "text": "Open a hotline with the neighbouring government.",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": 32
+      },
+      "3": {
+        "text": "Improve intelligence before escalating.",
+        "M": 16,
+        "E": -14,
+        "P": -4,
+        "D": 12
+      }
+    },
+    "Naval Fleet — Readiness Review": {
+      "rating": 3,
+      "text": "A review of naval fleet has revealed a difficult decision for your government. The immediate issue is: readiness review.",
+      "1": {
+        "text": "Repair existing equipment first.",
+        "M": 24,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "2": {
+        "text": "Ask allies to share training resources.",
+        "M": 16,
+        "E": -4,
+        "P": 4,
+        "D": 32
+      },
+      "3": {
+        "text": "Redirect funds to essential services.",
+        "M": -28,
+        "E": 24,
+        "P": 16,
+        "D": -4
+      }
+    },
+    "Naval Fleet — Equipment Shortage": {
+      "rating": 1,
+      "text": "The public and military leadership are debating the future of naval fleet. The immediate issue is: equipment shortage.",
+      "1": {
+        "text": "Run a focused readiness exercise.",
+        "M": 24,
+        "E": -14,
+        "P": 4,
+        "D": -7
+      },
+      "2": {
+        "text": "Create a joint monitoring team.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Order an independent security review.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Naval Fleet — Leadership Change": {
+      "rating": 2,
+      "text": "A sudden development has put naval fleet under national attention. The immediate issue is: leadership change.",
+      "1": {
+        "text": "Improve pay to retain experienced personnel.",
+        "M": 20,
+        "E": -28,
+        "P": 16,
+        "D": -4
+      },
+      "2": {
+        "text": "Expand technical training for recruits.",
+        "M": 16,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "3": {
+        "text": "Reduce non-essential posts.",
+        "M": -14,
+        "E": 12,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Naval Fleet — Public Inquiry": {
+      "rating": 3,
+      "text": "Your advisers disagree about how to handle naval fleet. The immediate issue is: public inquiry.",
+      "1": {
+        "text": "Strengthen military cyber defences.",
+        "M": 28,
+        "E": -28,
+        "P": 4,
+        "D": 8
+      },
+      "2": {
+        "text": "Share threat information with trusted partners.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": 32
+      },
+      "3": {
+        "text": "Patch urgent weaknesses after an audit.",
+        "M": 16,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Naval Fleet — Unexpected Incident": {
+      "rating": 1,
+      "text": "Your defence officials report a new challenge involving naval fleet. The immediate issue is: unexpected incident.",
+      "1": {
+        "text": "Deploy a rapid-response unit.",
+        "M": 24,
+        "E": -14,
+        "P": 4,
+        "D": -14
+      },
+      "2": {
+        "text": "Open a hotline with the neighbouring government.",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Improve intelligence before escalating.",
+        "M": 12,
+        "E": -14,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "Naval Fleet — Modernisation Plan": {
+      "rating": 2,
+      "text": "A review of naval fleet has revealed a difficult decision for your government. The immediate issue is: modernisation plan.",
+      "1": {
+        "text": "Repair existing equipment first.",
+        "M": 20,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "2": {
+        "text": "Ask allies to share training resources.",
+        "M": 12,
+        "E": -4,
+        "P": 4,
+        "D": 28
+      },
+      "3": {
+        "text": "Redirect funds to essential services.",
+        "M": -21,
+        "E": 20,
+        "P": 12,
+        "D": -4
+      }
+    },
+    "Naval Fleet — Recruitment Drive": {
+      "rating": 3,
+      "text": "The public and military leadership are debating the future of naval fleet. The immediate issue is: recruitment drive.",
+      "1": {
+        "text": "Run a focused readiness exercise.",
+        "M": 32,
+        "E": -28,
+        "P": 4,
+        "D": -7
+      },
+      "2": {
+        "text": "Create a joint monitoring team.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Order an independent security review.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 8
+      }
+    },
+    "Naval Fleet — Security Warning": {
+      "rating": 1,
+      "text": "A sudden development has put naval fleet under national attention. The immediate issue is: security warning.",
+      "1": {
+        "text": "Improve pay to retain experienced personnel.",
+        "M": 16,
+        "E": -21,
+        "P": 12,
+        "D": -4
+      },
+      "2": {
+        "text": "Expand technical training for recruits.",
+        "M": 12,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "3": {
+        "text": "Reduce non-essential posts.",
+        "M": -14,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Naval Fleet — International Request": {
+      "rating": 2,
+      "text": "Your advisers disagree about how to handle naval fleet. The immediate issue is: international request.",
+      "1": {
+        "text": "Strengthen military cyber defences.",
+        "M": 24,
+        "E": -21,
+        "P": 4,
+        "D": 8
+      },
+      "2": {
+        "text": "Share threat information with trusted partners.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": 28
+      },
+      "3": {
+        "text": "Patch urgent weaknesses after an audit.",
+        "M": 12,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Air Defence — Funding Dispute": {
+      "rating": 3,
+      "text": "Your defence officials report a new challenge involving air defence. The immediate issue is: funding dispute.",
+      "1": {
+        "text": "Deploy a rapid-response unit.",
+        "M": 40,
+        "E": -28,
+        "P": 4,
+        "D": -28
+      },
+      "2": {
+        "text": "Open a hotline with the neighbouring government.",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": 40
+      },
+      "3": {
+        "text": "Improve intelligence before escalating.",
+        "M": 20,
+        "E": -14,
+        "P": -4,
+        "D": 16
+      }
+    },
+    "Air Defence — Readiness Review": {
+      "rating": 1,
+      "text": "A review of air defence has revealed a difficult decision for your government. The immediate issue is: readiness review.",
+      "1": {
+        "text": "Repair existing equipment first.",
+        "M": 16,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "2": {
+        "text": "Ask allies to share training resources.",
+        "M": 8,
+        "E": -4,
+        "P": 4,
+        "D": 24
+      },
+      "3": {
+        "text": "Redirect funds to essential services.",
+        "M": -14,
+        "E": 16,
+        "P": 8,
+        "D": -4
+      }
+    },
+    "Air Defence — Equipment Shortage": {
+      "rating": 2,
+      "text": "The public and military leadership are debating the future of air defence. The immediate issue is: equipment shortage.",
+      "1": {
+        "text": "Run a focused readiness exercise.",
+        "M": 28,
+        "E": -21,
+        "P": 4,
+        "D": -7
+      },
+      "2": {
+        "text": "Create a joint monitoring team.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Order an independent security review.",
+        "M": -4,
+        "E": -7,
+        "P": 12,
+        "D": 8
+      }
+    },
+    "Air Defence — Leadership Change": {
+      "rating": 3,
+      "text": "A sudden development has put air defence under national attention. The immediate issue is: leadership change.",
+      "1": {
+        "text": "Improve pay to retain experienced personnel.",
+        "M": 24,
+        "E": -35,
+        "P": 20,
+        "D": -4
+      },
+      "2": {
+        "text": "Expand technical training for recruits.",
+        "M": 20,
+        "E": -14,
+        "P": 8,
+        "D": 4
+      },
+      "3": {
+        "text": "Reduce non-essential posts.",
+        "M": -14,
+        "E": 16,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Air Defence — Public Inquiry": {
+      "rating": 1,
+      "text": "Your advisers disagree about how to handle air defence. The immediate issue is: public inquiry.",
+      "1": {
+        "text": "Strengthen military cyber defences.",
+        "M": 20,
+        "E": -14,
+        "P": 4,
+        "D": 8
+      },
+      "2": {
+        "text": "Share threat information with trusted partners.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": 24
+      },
+      "3": {
+        "text": "Patch urgent weaknesses after an audit.",
+        "M": 8,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    }
+  },
+  "economic": {
+    "Small Businesses — Tax Reform Debate": {
+      "rating": 1,
+      "text": "Economic advisers warn that small businesses needs your attention. The immediate issue is: tax reform debate.",
+      "1": {
+        "text": "Offer temporary low-interest loans to small firms.",
+        "M": -4,
+        "E": 24,
+        "P": 16,
+        "D": 4
+      },
+      "2": {
+        "text": "Cut red tape for new businesses.",
+        "M": -4,
+        "E": 16,
+        "P": 8,
+        "D": 8
+      },
+      "3": {
+        "text": "Target aid only at the hardest-hit areas.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Small Businesses — Investment Proposal": {
+      "rating": 2,
+      "text": "A new report about small businesses has created pressure for a decision. The immediate issue is: investment proposal.",
+      "1": {
+        "text": "Fund infrastructure that creates jobs.",
+        "M": -4,
+        "E": 32,
+        "P": 16,
+        "D": 4
+      },
+      "2": {
+        "text": "Reward companies that hire and train workers.",
+        "M": -4,
+        "E": 24,
+        "P": 20,
+        "D": 4
+      },
+      "3": {
+        "text": "Delay spending until a cost review is complete.",
+        "M": -4,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Small Businesses — Supply Shortage": {
+      "rating": 3,
+      "text": "Business leaders and citizens disagree over the next step for small businesses. The immediate issue is: supply shortage.",
+      "1": {
+        "text": "Release reserves to stabilise essential prices.",
+        "M": -4,
+        "E": 28,
+        "P": 24,
+        "D": -4
+      },
+      "2": {
+        "text": "Work with suppliers to restore stock.",
+        "M": -4,
+        "E": 24,
+        "P": 16,
+        "D": 16
+      },
+      "3": {
+        "text": "Monitor prices while allowing the market to adjust.",
+        "M": -4,
+        "E": 4,
+        "P": -35,
+        "D": 4
+      }
+    },
+    "Small Businesses — Price Surge": {
+      "rating": 1,
+      "text": "A sudden change has made small businesses a major national issue. The immediate issue is: price surge.",
+      "1": {
+        "text": "Invest in domestic energy production.",
+        "M": 4,
+        "E": 24,
+        "P": 8,
+        "D": 8
+      },
+      "2": {
+        "text": "Negotiate imports from several suppliers.",
+        "M": -4,
+        "E": 16,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Ask the public to conserve energy.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": 4
+      }
+    },
+    "Small Businesses — Jobs Report": {
+      "rating": 2,
+      "text": "Your cabinet is divided over how to support small businesses. The immediate issue is: jobs report.",
+      "1": {
+        "text": "Fund apprenticeships in high-demand industries.",
+        "M": -4,
+        "E": 24,
+        "P": 24,
+        "D": 4
+      },
+      "2": {
+        "text": "Attract investors with stable regulations.",
+        "M": -4,
+        "E": 28,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Prioritise debt reduction over new incentives.",
+        "M": -4,
+        "E": 12,
+        "P": -14,
+        "D": 4
+      }
+    },
+    "Small Businesses — Budget Review": {
+      "rating": 3,
+      "text": "Economic advisers warn that small businesses needs your attention. The immediate issue is: budget review.",
+      "1": {
+        "text": "Offer temporary low-interest loans to small firms.",
+        "M": -4,
+        "E": 32,
+        "P": 24,
+        "D": 4
+      },
+      "2": {
+        "text": "Cut red tape for new businesses.",
+        "M": -4,
+        "E": 24,
+        "P": 16,
+        "D": 8
+      },
+      "3": {
+        "text": "Target aid only at the hardest-hit areas.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Small Businesses — Export Opportunity": {
+      "rating": 1,
+      "text": "A new report about small businesses has created pressure for a decision. The immediate issue is: export opportunity.",
+      "1": {
+        "text": "Fund infrastructure that creates jobs.",
+        "M": -4,
+        "E": 24,
+        "P": 12,
+        "D": 4
+      },
+      "2": {
+        "text": "Reward companies that hire and train workers.",
+        "M": -4,
+        "E": 20,
+        "P": 16,
+        "D": 4
+      },
+      "3": {
+        "text": "Delay spending until a cost review is complete.",
+        "M": -4,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Small Businesses — Regulatory Dispute": {
+      "rating": 2,
+      "text": "Business leaders and citizens disagree over the next step for small businesses. The immediate issue is: regulatory dispute.",
+      "1": {
+        "text": "Release reserves to stabilise essential prices.",
+        "M": -4,
+        "E": 24,
+        "P": 20,
+        "D": -4
+      },
+      "2": {
+        "text": "Work with suppliers to restore stock.",
+        "M": -4,
+        "E": 20,
+        "P": 12,
+        "D": 12
+      },
+      "3": {
+        "text": "Monitor prices while allowing the market to adjust.",
+        "M": -4,
+        "E": 4,
+        "P": -28,
+        "D": 4
+      }
+    },
+    "Small Businesses — Infrastructure Plan": {
+      "rating": 3,
+      "text": "A sudden change has made small businesses a major national issue. The immediate issue is: infrastructure plan.",
+      "1": {
+        "text": "Invest in domestic energy production.",
+        "M": 4,
+        "E": 40,
+        "P": 16,
+        "D": 8
+      },
+      "2": {
+        "text": "Negotiate imports from several suppliers.",
+        "M": -4,
+        "E": 24,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Ask the public to conserve energy.",
+        "M": -4,
+        "E": 8,
+        "P": -28,
+        "D": 4
+      }
+    },
+    "Small Businesses — Market Shock": {
+      "rating": 1,
+      "text": "Your cabinet is divided over how to support small businesses. The immediate issue is: market shock.",
+      "1": {
+        "text": "Fund apprenticeships in high-demand industries.",
+        "M": -4,
+        "E": 20,
+        "P": 20,
+        "D": 4
+      },
+      "2": {
+        "text": "Attract investors with stable regulations.",
+        "M": -4,
+        "E": 24,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Prioritise debt reduction over new incentives.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": 4
+      }
+    },
+    "National Railways — Tax Reform Debate": {
+      "rating": 2,
+      "text": "Economic advisers warn that national railways needs your attention. The immediate issue is: tax reform debate.",
+      "1": {
+        "text": "Offer temporary low-interest loans to small firms.",
+        "M": -4,
+        "E": 28,
+        "P": 20,
+        "D": 4
+      },
+      "2": {
+        "text": "Cut red tape for new businesses.",
+        "M": -4,
+        "E": 20,
+        "P": 12,
+        "D": 8
+      },
+      "3": {
+        "text": "Target aid only at the hardest-hit areas.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "National Railways — Investment Proposal": {
+      "rating": 3,
+      "text": "A new report about national railways has created pressure for a decision. The immediate issue is: investment proposal.",
+      "1": {
+        "text": "Fund infrastructure that creates jobs.",
+        "M": -4,
+        "E": 40,
+        "P": 20,
+        "D": 4
+      },
+      "2": {
+        "text": "Reward companies that hire and train workers.",
+        "M": -4,
+        "E": 28,
+        "P": 24,
+        "D": 4
+      },
+      "3": {
+        "text": "Delay spending until a cost review is complete.",
+        "M": -4,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "National Railways — Supply Shortage": {
+      "rating": 1,
+      "text": "Business leaders and citizens disagree over the next step for national railways. The immediate issue is: supply shortage.",
+      "1": {
+        "text": "Release reserves to stabilise essential prices.",
+        "M": -4,
+        "E": 20,
+        "P": 16,
+        "D": -4
+      },
+      "2": {
+        "text": "Work with suppliers to restore stock.",
+        "M": -4,
+        "E": 16,
+        "P": 8,
+        "D": 8
+      },
+      "3": {
+        "text": "Monitor prices while allowing the market to adjust.",
+        "M": -4,
+        "E": 4,
+        "P": -21,
+        "D": 4
+      }
+    },
+    "National Railways — Price Surge": {
+      "rating": 2,
+      "text": "A sudden change has made national railways a major national issue. The immediate issue is: price surge.",
+      "1": {
+        "text": "Invest in domestic energy production.",
+        "M": 4,
+        "E": 32,
+        "P": 12,
+        "D": 8
+      },
+      "2": {
+        "text": "Negotiate imports from several suppliers.",
+        "M": -4,
+        "E": 20,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Ask the public to conserve energy.",
+        "M": -4,
+        "E": 8,
+        "P": -21,
+        "D": 4
+      }
+    },
+    "National Railways — Jobs Report": {
+      "rating": 3,
+      "text": "Your cabinet is divided over how to support national railways. The immediate issue is: jobs report.",
+      "1": {
+        "text": "Fund apprenticeships in high-demand industries.",
+        "M": -4,
+        "E": 28,
+        "P": 28,
+        "D": 4
+      },
+      "2": {
+        "text": "Attract investors with stable regulations.",
+        "M": -4,
+        "E": 32,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Prioritise debt reduction over new incentives.",
+        "M": -4,
+        "E": 16,
+        "P": -14,
+        "D": 4
+      }
+    },
+    "National Railways — Budget Review": {
+      "rating": 1,
+      "text": "Economic advisers warn that national railways needs your attention. The immediate issue is: budget review.",
+      "1": {
+        "text": "Offer temporary low-interest loans to small firms.",
+        "M": -4,
+        "E": 24,
+        "P": 16,
+        "D": 4
+      },
+      "2": {
+        "text": "Cut red tape for new businesses.",
+        "M": -4,
+        "E": 16,
+        "P": 8,
+        "D": 8
+      },
+      "3": {
+        "text": "Target aid only at the hardest-hit areas.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "National Railways — Export Opportunity": {
+      "rating": 2,
+      "text": "A new report about national railways has created pressure for a decision. The immediate issue is: export opportunity.",
+      "1": {
+        "text": "Fund infrastructure that creates jobs.",
+        "M": -4,
+        "E": 32,
+        "P": 16,
+        "D": 4
+      },
+      "2": {
+        "text": "Reward companies that hire and train workers.",
+        "M": -4,
+        "E": 24,
+        "P": 20,
+        "D": 4
+      },
+      "3": {
+        "text": "Delay spending until a cost review is complete.",
+        "M": -4,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "National Railways — Regulatory Dispute": {
+      "rating": 3,
+      "text": "Business leaders and citizens disagree over the next step for national railways. The immediate issue is: regulatory dispute.",
+      "1": {
+        "text": "Release reserves to stabilise essential prices.",
+        "M": -4,
+        "E": 28,
+        "P": 24,
+        "D": -4
+      },
+      "2": {
+        "text": "Work with suppliers to restore stock.",
+        "M": -4,
+        "E": 24,
+        "P": 16,
+        "D": 16
+      },
+      "3": {
+        "text": "Monitor prices while allowing the market to adjust.",
+        "M": -4,
+        "E": 4,
+        "P": -35,
+        "D": 4
+      }
+    },
+    "National Railways — Infrastructure Plan": {
+      "rating": 1,
+      "text": "A sudden change has made national railways a major national issue. The immediate issue is: infrastructure plan.",
+      "1": {
+        "text": "Invest in domestic energy production.",
+        "M": 4,
+        "E": 24,
+        "P": 8,
+        "D": 8
+      },
+      "2": {
+        "text": "Negotiate imports from several suppliers.",
+        "M": -4,
+        "E": 16,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Ask the public to conserve energy.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": 4
+      }
+    },
+    "National Railways — Market Shock": {
+      "rating": 2,
+      "text": "Your cabinet is divided over how to support national railways. The immediate issue is: market shock.",
+      "1": {
+        "text": "Fund apprenticeships in high-demand industries.",
+        "M": -4,
+        "E": 24,
+        "P": 24,
+        "D": 4
+      },
+      "2": {
+        "text": "Attract investors with stable regulations.",
+        "M": -4,
+        "E": 28,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Prioritise debt reduction over new incentives.",
+        "M": -4,
+        "E": 12,
+        "P": -14,
+        "D": 4
+      }
+    },
+    "Agriculture Sector — Tax Reform Debate": {
+      "rating": 3,
+      "text": "Economic advisers warn that agriculture sector needs your attention. The immediate issue is: tax reform debate.",
+      "1": {
+        "text": "Offer temporary low-interest loans to small firms.",
+        "M": -4,
+        "E": 32,
+        "P": 24,
+        "D": 4
+      },
+      "2": {
+        "text": "Cut red tape for new businesses.",
+        "M": -4,
+        "E": 24,
+        "P": 16,
+        "D": 8
+      },
+      "3": {
+        "text": "Target aid only at the hardest-hit areas.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Agriculture Sector — Investment Proposal": {
+      "rating": 1,
+      "text": "A new report about agriculture sector has created pressure for a decision. The immediate issue is: investment proposal.",
+      "1": {
+        "text": "Fund infrastructure that creates jobs.",
+        "M": -4,
+        "E": 24,
+        "P": 12,
+        "D": 4
+      },
+      "2": {
+        "text": "Reward companies that hire and train workers.",
+        "M": -4,
+        "E": 20,
+        "P": 16,
+        "D": 4
+      },
+      "3": {
+        "text": "Delay spending until a cost review is complete.",
+        "M": -4,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "Agriculture Sector — Supply Shortage": {
+      "rating": 2,
+      "text": "Business leaders and citizens disagree over the next step for agriculture sector. The immediate issue is: supply shortage.",
+      "1": {
+        "text": "Release reserves to stabilise essential prices.",
+        "M": -4,
+        "E": 24,
+        "P": 20,
+        "D": -4
+      },
+      "2": {
+        "text": "Work with suppliers to restore stock.",
+        "M": -4,
+        "E": 20,
+        "P": 12,
+        "D": 12
+      },
+      "3": {
+        "text": "Monitor prices while allowing the market to adjust.",
+        "M": -4,
+        "E": 4,
+        "P": -28,
+        "D": 4
+      }
+    },
+    "Agriculture Sector — Price Surge": {
+      "rating": 3,
+      "text": "A sudden change has made agriculture sector a major national issue. The immediate issue is: price surge.",
+      "1": {
+        "text": "Invest in domestic energy production.",
+        "M": 4,
+        "E": 40,
+        "P": 16,
+        "D": 8
+      },
+      "2": {
+        "text": "Negotiate imports from several suppliers.",
+        "M": -4,
+        "E": 24,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Ask the public to conserve energy.",
+        "M": -4,
+        "E": 8,
+        "P": -28,
+        "D": 4
+      }
+    },
+    "Agriculture Sector — Jobs Report": {
+      "rating": 1,
+      "text": "Your cabinet is divided over how to support agriculture sector. The immediate issue is: jobs report.",
+      "1": {
+        "text": "Fund apprenticeships in high-demand industries.",
+        "M": -4,
+        "E": 20,
+        "P": 20,
+        "D": 4
+      },
+      "2": {
+        "text": "Attract investors with stable regulations.",
+        "M": -4,
+        "E": 24,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Prioritise debt reduction over new incentives.",
+        "M": -4,
+        "E": 8,
+        "P": -14,
+        "D": 4
+      }
+    }
+  },
+  "public": {
+    "Public Hospitals — Nationwide Petition": {
+      "rating": 1,
+      "text": "Citizens are demanding action on public hospitals. The immediate issue is: nationwide petition.",
+      "1": {
+        "text": "Meet community leaders and publish an action plan.",
+        "M": -4,
+        "E": -14,
+        "P": 24,
+        "D": 12
+      },
+      "2": {
+        "text": "Launch a public feedback portal.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 8
+      },
+      "3": {
+        "text": "Test a small solution through local councils.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Service Review": {
+      "rating": 2,
+      "text": "A public review of public hospitals has sparked a national debate. The immediate issue is: service review.",
+      "1": {
+        "text": "Increase funding for overcrowded schools.",
+        "M": -4,
+        "E": -35,
+        "P": 32,
+        "D": 8
+      },
+      "2": {
+        "text": "Recruit teachers and expand skills programmes.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 12
+      },
+      "3": {
+        "text": "Audit current spending before changing the budget.",
+        "M": -4,
+        "E": 4,
+        "P": 4,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Budget Disagreement": {
+      "rating": 3,
+      "text": "Community leaders disagree with your cabinet about public hospitals. The immediate issue is: budget disagreement.",
+      "1": {
+        "text": "Increase buses on the busiest routes.",
+        "M": -4,
+        "E": -35,
+        "P": 32,
+        "D": 8
+      },
+      "2": {
+        "text": "Offer discounted transport passes.",
+        "M": -4,
+        "E": -28,
+        "P": 28,
+        "D": 4
+      },
+      "3": {
+        "text": "Trial changes in one city first.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Community Campaign": {
+      "rating": 1,
+      "text": "A recent event has made public hospitals a priority for voters. The immediate issue is: community campaign.",
+      "1": {
+        "text": "Send mobile services to underserved communities.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 8
+      },
+      "2": {
+        "text": "Give local councils grants to solve local needs.",
+        "M": -4,
+        "E": -14,
+        "P": 16,
+        "D": 12
+      },
+      "3": {
+        "text": "Publish a needs assessment and phase in changes.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Unexpected Shortfall": {
+      "rating": 2,
+      "text": "Your government faces growing pressure to respond to public hospitals. The immediate issue is: unexpected shortfall.",
+      "1": {
+        "text": "Open a transparent investigation.",
+        "M": -4,
+        "E": -14,
+        "P": 28,
+        "D": 16
+      },
+      "2": {
+        "text": "Bring representatives together to negotiate.",
+        "M": -4,
+        "E": -7,
+        "P": 20,
+        "D": 20
+      },
+      "3": {
+        "text": "Enforce current rules consistently.",
+        "M": 8,
+        "E": 4,
+        "P": -21,
+        "D": -4
+      }
+    },
+    "Public Hospitals — Reform Proposal": {
+      "rating": 3,
+      "text": "Citizens are demanding action on public hospitals. The immediate issue is: reform proposal.",
+      "1": {
+        "text": "Meet community leaders and publish an action plan.",
+        "M": -4,
+        "E": -14,
+        "P": 40,
+        "D": 20
+      },
+      "2": {
+        "text": "Launch a public feedback portal.",
+        "M": -4,
+        "E": -7,
+        "P": 24,
+        "D": 16
+      },
+      "3": {
+        "text": "Test a small solution through local councils.",
+        "M": -4,
+        "E": 4,
+        "P": 16,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Public Demonstration": {
+      "rating": 1,
+      "text": "A public review of public hospitals has sparked a national debate. The immediate issue is: public demonstration.",
+      "1": {
+        "text": "Increase funding for overcrowded schools.",
+        "M": -4,
+        "E": -28,
+        "P": 24,
+        "D": 8
+      },
+      "2": {
+        "text": "Recruit teachers and expand skills programmes.",
+        "M": -4,
+        "E": -14,
+        "P": 20,
+        "D": 8
+      },
+      "3": {
+        "text": "Audit current spending before changing the budget.",
+        "M": -4,
+        "E": 4,
+        "P": 4,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Media Investigation": {
+      "rating": 2,
+      "text": "Community leaders disagree with your cabinet about public hospitals. The immediate issue is: media investigation.",
+      "1": {
+        "text": "Increase buses on the busiest routes.",
+        "M": -4,
+        "E": -28,
+        "P": 28,
+        "D": 8
+      },
+      "2": {
+        "text": "Offer discounted transport passes.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 4
+      },
+      "3": {
+        "text": "Trial changes in one city first.",
+        "M": -4,
+        "E": -7,
+        "P": 12,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Local Emergency": {
+      "rating": 3,
+      "text": "A recent event has made public hospitals a priority for voters. The immediate issue is: local emergency.",
+      "1": {
+        "text": "Send mobile services to underserved communities.",
+        "M": -4,
+        "E": -35,
+        "P": 32,
+        "D": 16
+      },
+      "2": {
+        "text": "Give local councils grants to solve local needs.",
+        "M": -4,
+        "E": -28,
+        "P": 24,
+        "D": 20
+      },
+      "3": {
+        "text": "Publish a needs assessment and phase in changes.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Election Promise": {
+      "rating": 1,
+      "text": "Your government faces growing pressure to respond to public hospitals. The immediate issue is: election promise.",
+      "1": {
+        "text": "Open a transparent investigation.",
+        "M": -4,
+        "E": -14,
+        "P": 24,
+        "D": 12
+      },
+      "2": {
+        "text": "Bring representatives together to negotiate.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 16
+      },
+      "3": {
+        "text": "Enforce current rules consistently.",
+        "M": 8,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    },
+    "School System — Nationwide Petition": {
+      "rating": 2,
+      "text": "Citizens are demanding action on school system. The immediate issue is: nationwide petition.",
+      "1": {
+        "text": "Meet community leaders and publish an action plan.",
+        "M": -4,
+        "E": -14,
+        "P": 32,
+        "D": 16
+      },
+      "2": {
+        "text": "Launch a public feedback portal.",
+        "M": -4,
+        "E": -7,
+        "P": 20,
+        "D": 12
+      },
+      "3": {
+        "text": "Test a small solution through local councils.",
+        "M": -4,
+        "E": 4,
+        "P": 12,
+        "D": 8
+      }
+    },
+    "School System — Service Review": {
+      "rating": 3,
+      "text": "A public review of school system has sparked a national debate. The immediate issue is: service review.",
+      "1": {
+        "text": "Increase funding for overcrowded schools.",
+        "M": -4,
+        "E": -42,
+        "P": 40,
+        "D": 8
+      },
+      "2": {
+        "text": "Recruit teachers and expand skills programmes.",
+        "M": -4,
+        "E": -28,
+        "P": 28,
+        "D": 16
+      },
+      "3": {
+        "text": "Audit current spending before changing the budget.",
+        "M": -4,
+        "E": 4,
+        "P": 4,
+        "D": 8
+      }
+    },
+    "School System — Budget Disagreement": {
+      "rating": 1,
+      "text": "Community leaders disagree with your cabinet about school system. The immediate issue is: budget disagreement.",
+      "1": {
+        "text": "Increase buses on the busiest routes.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 8
+      },
+      "2": {
+        "text": "Offer discounted transport passes.",
+        "M": -4,
+        "E": -14,
+        "P": 20,
+        "D": 4
+      },
+      "3": {
+        "text": "Trial changes in one city first.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "School System — Community Campaign": {
+      "rating": 2,
+      "text": "A recent event has made school system a priority for voters. The immediate issue is: community campaign.",
+      "1": {
+        "text": "Send mobile services to underserved communities.",
+        "M": -4,
+        "E": -28,
+        "P": 28,
+        "D": 12
+      },
+      "2": {
+        "text": "Give local councils grants to solve local needs.",
+        "M": -4,
+        "E": -21,
+        "P": 20,
+        "D": 16
+      },
+      "3": {
+        "text": "Publish a needs assessment and phase in changes.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "School System — Unexpected Shortfall": {
+      "rating": 3,
+      "text": "Your government faces growing pressure to respond to school system. The immediate issue is: unexpected shortfall.",
+      "1": {
+        "text": "Open a transparent investigation.",
+        "M": -4,
+        "E": -14,
+        "P": 32,
+        "D": 20
+      },
+      "2": {
+        "text": "Bring representatives together to negotiate.",
+        "M": -4,
+        "E": -7,
+        "P": 24,
+        "D": 24
+      },
+      "3": {
+        "text": "Enforce current rules consistently.",
+        "M": 8,
+        "E": 4,
+        "P": -28,
+        "D": -4
+      }
+    },
+    "School System — Reform Proposal": {
+      "rating": 1,
+      "text": "Citizens are demanding action on school system. The immediate issue is: reform proposal.",
+      "1": {
+        "text": "Meet community leaders and publish an action plan.",
+        "M": -4,
+        "E": -14,
+        "P": 24,
+        "D": 12
+      },
+      "2": {
+        "text": "Launch a public feedback portal.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 8
+      },
+      "3": {
+        "text": "Test a small solution through local councils.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "School System — Public Demonstration": {
+      "rating": 2,
+      "text": "A public review of school system has sparked a national debate. The immediate issue is: public demonstration.",
+      "1": {
+        "text": "Increase funding for overcrowded schools.",
+        "M": -4,
+        "E": -35,
+        "P": 32,
+        "D": 8
+      },
+      "2": {
+        "text": "Recruit teachers and expand skills programmes.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 12
+      },
+      "3": {
+        "text": "Audit current spending before changing the budget.",
+        "M": -4,
+        "E": 4,
+        "P": 4,
+        "D": 8
+      }
+    },
+    "School System — Media Investigation": {
+      "rating": 3,
+      "text": "Community leaders disagree with your cabinet about school system. The immediate issue is: media investigation.",
+      "1": {
+        "text": "Increase buses on the busiest routes.",
+        "M": -4,
+        "E": -35,
+        "P": 32,
+        "D": 8
+      },
+      "2": {
+        "text": "Offer discounted transport passes.",
+        "M": -4,
+        "E": -28,
+        "P": 28,
+        "D": 4
+      },
+      "3": {
+        "text": "Trial changes in one city first.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 8
+      }
+    },
+    "School System — Local Emergency": {
+      "rating": 1,
+      "text": "A recent event has made school system a priority for voters. The immediate issue is: local emergency.",
+      "1": {
+        "text": "Send mobile services to underserved communities.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 8
+      },
+      "2": {
+        "text": "Give local councils grants to solve local needs.",
+        "M": -4,
+        "E": -14,
+        "P": 16,
+        "D": 12
+      },
+      "3": {
+        "text": "Publish a needs assessment and phase in changes.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "School System — Election Promise": {
+      "rating": 2,
+      "text": "Your government faces growing pressure to respond to school system. The immediate issue is: election promise.",
+      "1": {
+        "text": "Open a transparent investigation.",
+        "M": -4,
+        "E": -14,
+        "P": 28,
+        "D": 16
+      },
+      "2": {
+        "text": "Bring representatives together to negotiate.",
+        "M": -4,
+        "E": -7,
+        "P": 20,
+        "D": 20
+      },
+      "3": {
+        "text": "Enforce current rules consistently.",
+        "M": 8,
+        "E": 4,
+        "P": -21,
+        "D": -4
+      }
+    },
+    "City Transport — Nationwide Petition": {
+      "rating": 3,
+      "text": "Citizens are demanding action on city transport. The immediate issue is: nationwide petition.",
+      "1": {
+        "text": "Meet community leaders and publish an action plan.",
+        "M": -4,
+        "E": -14,
+        "P": 40,
+        "D": 20
+      },
+      "2": {
+        "text": "Launch a public feedback portal.",
+        "M": -4,
+        "E": -7,
+        "P": 24,
+        "D": 16
+      },
+      "3": {
+        "text": "Test a small solution through local councils.",
+        "M": -4,
+        "E": 4,
+        "P": 16,
+        "D": 8
+      }
+    },
+    "City Transport — Service Review": {
+      "rating": 1,
+      "text": "A public review of city transport has sparked a national debate. The immediate issue is: service review.",
+      "1": {
+        "text": "Increase funding for overcrowded schools.",
+        "M": -4,
+        "E": -28,
+        "P": 24,
+        "D": 8
+      },
+      "2": {
+        "text": "Recruit teachers and expand skills programmes.",
+        "M": -4,
+        "E": -14,
+        "P": 20,
+        "D": 8
+      },
+      "3": {
+        "text": "Audit current spending before changing the budget.",
+        "M": -4,
+        "E": 4,
+        "P": 4,
+        "D": 8
+      }
+    },
+    "City Transport — Budget Disagreement": {
+      "rating": 2,
+      "text": "Community leaders disagree with your cabinet about city transport. The immediate issue is: budget disagreement.",
+      "1": {
+        "text": "Increase buses on the busiest routes.",
+        "M": -4,
+        "E": -28,
+        "P": 28,
+        "D": 8
+      },
+      "2": {
+        "text": "Offer discounted transport passes.",
+        "M": -4,
+        "E": -21,
+        "P": 24,
+        "D": 4
+      },
+      "3": {
+        "text": "Trial changes in one city first.",
+        "M": -4,
+        "E": -7,
+        "P": 12,
+        "D": 8
+      }
+    },
+    "City Transport — Community Campaign": {
+      "rating": 3,
+      "text": "A recent event has made city transport a priority for voters. The immediate issue is: community campaign.",
+      "1": {
+        "text": "Send mobile services to underserved communities.",
+        "M": -4,
+        "E": -35,
+        "P": 32,
+        "D": 16
+      },
+      "2": {
+        "text": "Give local councils grants to solve local needs.",
+        "M": -4,
+        "E": -28,
+        "P": 24,
+        "D": 20
+      },
+      "3": {
+        "text": "Publish a needs assessment and phase in changes.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "City Transport — Unexpected Shortfall": {
+      "rating": 1,
+      "text": "Your government faces growing pressure to respond to city transport. The immediate issue is: unexpected shortfall.",
+      "1": {
+        "text": "Open a transparent investigation.",
+        "M": -4,
+        "E": -14,
+        "P": 24,
+        "D": 12
+      },
+      "2": {
+        "text": "Bring representatives together to negotiate.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 16
+      },
+      "3": {
+        "text": "Enforce current rules consistently.",
+        "M": 8,
+        "E": 4,
+        "P": -14,
+        "D": -4
+      }
+    }
+  },
+  "diplomacy": {
+    "Neighbouring State — Summit Invitation": {
+      "rating": 1,
+      "text": "Foreign officials have requested your response regarding the neighbouring state. The immediate issue is: summit invitation.",
+      "1": {
+        "text": "Arrange a private meeting to resolve the dispute.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 24
+      },
+      "2": {
+        "text": "Invite a neutral mediator.",
+        "M": -4,
+        "E": -4,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Issue a firm statement while keeping talks open.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": -14
+      }
+    },
+    "Neighbouring State — Trade Disagreement": {
+      "rating": 2,
+      "text": "A diplomatic development involving the neighbouring state needs your attention. The immediate issue is: trade disagreement.",
+      "1": {
+        "text": "Offer a phased trade deal with safeguards.",
+        "M": -4,
+        "E": 24,
+        "P": 8,
+        "D": 32
+      },
+      "2": {
+        "text": "Create a joint group to settle technical details.",
+        "M": -4,
+        "E": 12,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Pause talks until the terms are clarified.",
+        "M": 4,
+        "E": -14,
+        "P": -7,
+        "D": -21
+      }
+    },
+    "Neighbouring State — Peace Proposal": {
+      "rating": 3,
+      "text": "Your ambassadors report disagreement over the neighbouring state. The immediate issue is: peace proposal.",
+      "1": {
+        "text": "Send aid through an international agency.",
+        "M": -4,
+        "E": -28,
+        "P": 24,
+        "D": 32
+      },
+      "2": {
+        "text": "Coordinate a regional response and share costs.",
+        "M": -4,
+        "E": -14,
+        "P": 16,
+        "D": 40
+      },
+      "3": {
+        "text": "Provide limited aid with independent oversight.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 20
+      }
+    },
+    "Neighbouring State — Sanctions Warning": {
+      "rating": 1,
+      "text": "An international announcement about the neighbouring state has put pressure on your cabinet. The immediate issue is: sanctions warning.",
+      "1": {
+        "text": "Host a summit with a neutral partner.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 28
+      },
+      "2": {
+        "text": "Draft an agreement with clear checkpoints.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Continue quiet diplomacy without public promises.",
+        "M": -4,
+        "E": -4,
+        "P": -7,
+        "D": 8
+      }
+    },
+    "Neighbouring State — Joint Research Offer": {
+      "rating": 2,
+      "text": "Your advisers are split on how to handle the neighbouring state. The immediate issue is: joint research offer.",
+      "1": {
+        "text": "Join the treaty and help shape its rules.",
+        "M": -4,
+        "E": -14,
+        "P": 12,
+        "D": 32
+      },
+      "2": {
+        "text": "Request stronger protections before signing.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Propose a narrower bilateral agreement instead.",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -14
+      }
+    },
+    "Neighbouring State — Border Consultation": {
+      "rating": 3,
+      "text": "Foreign officials have requested your response regarding the neighbouring state. The immediate issue is: border consultation.",
+      "1": {
+        "text": "Arrange a private meeting to resolve the dispute.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 40
+      },
+      "2": {
+        "text": "Invite a neutral mediator.",
+        "M": -4,
+        "E": -4,
+        "P": 8,
+        "D": 32
+      },
+      "3": {
+        "text": "Issue a firm statement while keeping talks open.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": -28
+      }
+    },
+    "Neighbouring State — Emergency Appeal": {
+      "rating": 1,
+      "text": "A diplomatic development involving the neighbouring state needs your attention. The immediate issue is: emergency appeal.",
+      "1": {
+        "text": "Offer a phased trade deal with safeguards.",
+        "M": -4,
+        "E": 20,
+        "P": 8,
+        "D": 24
+      },
+      "2": {
+        "text": "Create a joint group to settle technical details.",
+        "M": -4,
+        "E": 8,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Pause talks until the terms are clarified.",
+        "M": 4,
+        "E": -14,
+        "P": -7,
+        "D": -14
+      }
+    },
+    "Neighbouring State — Treaty Review": {
+      "rating": 2,
+      "text": "Your ambassadors report disagreement over the neighbouring state. The immediate issue is: treaty review.",
+      "1": {
+        "text": "Send aid through an international agency.",
+        "M": -4,
+        "E": -21,
+        "P": 20,
+        "D": 28
+      },
+      "2": {
+        "text": "Coordinate a regional response and share costs.",
+        "M": -4,
+        "E": -14,
+        "P": 12,
+        "D": 32
+      },
+      "3": {
+        "text": "Provide limited aid with independent oversight.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 16
+      }
+    },
+    "Neighbouring State — Leadership Transition": {
+      "rating": 3,
+      "text": "An international announcement about the neighbouring state has put pressure on your cabinet. The immediate issue is: leadership transition.",
+      "1": {
+        "text": "Host a summit with a neutral partner.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 44
+      },
+      "2": {
+        "text": "Draft an agreement with clear checkpoints.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 32
+      },
+      "3": {
+        "text": "Continue quiet diplomacy without public promises.",
+        "M": -4,
+        "E": -4,
+        "P": -7,
+        "D": 16
+      }
+    },
+    "Neighbouring State — Public Statement": {
+      "rating": 1,
+      "text": "Your advisers are split on how to handle the neighbouring state. The immediate issue is: public statement.",
+      "1": {
+        "text": "Join the treaty and help shape its rules.",
+        "M": -4,
+        "E": -14,
+        "P": 8,
+        "D": 24
+      },
+      "2": {
+        "text": "Request stronger protections before signing.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 16
+      },
+      "3": {
+        "text": "Propose a narrower bilateral agreement instead.",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -14
+      }
+    },
+    "Regional Union — Summit Invitation": {
+      "rating": 2,
+      "text": "Foreign officials have requested your response regarding the regional union. The immediate issue is: summit invitation.",
+      "1": {
+        "text": "Arrange a private meeting to resolve the dispute.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 32
+      },
+      "2": {
+        "text": "Invite a neutral mediator.",
+        "M": -4,
+        "E": -4,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Issue a firm statement while keeping talks open.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": -21
+      }
+    },
+    "Regional Union — Trade Disagreement": {
+      "rating": 3,
+      "text": "A diplomatic development involving the regional union needs your attention. The immediate issue is: trade disagreement.",
+      "1": {
+        "text": "Offer a phased trade deal with safeguards.",
+        "M": -4,
+        "E": 28,
+        "P": 8,
+        "D": 40
+      },
+      "2": {
+        "text": "Create a joint group to settle technical details.",
+        "M": -4,
+        "E": 16,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Pause talks until the terms are clarified.",
+        "M": 4,
+        "E": -14,
+        "P": -7,
+        "D": -28
+      }
+    },
+    "Regional Union — Peace Proposal": {
+      "rating": 1,
+      "text": "Your ambassadors report disagreement over the regional union. The immediate issue is: peace proposal.",
+      "1": {
+        "text": "Send aid through an international agency.",
+        "M": -4,
+        "E": -14,
+        "P": 16,
+        "D": 24
+      },
+      "2": {
+        "text": "Coordinate a regional response and share costs.",
+        "M": -4,
+        "E": -14,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Provide limited aid with independent oversight.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 12
+      }
+    },
+    "Regional Union — Sanctions Warning": {
+      "rating": 2,
+      "text": "An international announcement about the regional union has put pressure on your cabinet. The immediate issue is: sanctions warning.",
+      "1": {
+        "text": "Host a summit with a neutral partner.",
+        "M": -4,
+        "E": -7,
+        "P": 12,
+        "D": 36
+      },
+      "2": {
+        "text": "Draft an agreement with clear checkpoints.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 28
+      },
+      "3": {
+        "text": "Continue quiet diplomacy without public promises.",
+        "M": -4,
+        "E": -4,
+        "P": -7,
+        "D": 12
+      }
+    },
+    "Regional Union — Joint Research Offer": {
+      "rating": 3,
+      "text": "Your advisers are split on how to handle the regional union. The immediate issue is: joint research offer.",
+      "1": {
+        "text": "Join the treaty and help shape its rules.",
+        "M": -4,
+        "E": -14,
+        "P": 16,
+        "D": 40
+      },
+      "2": {
+        "text": "Request stronger protections before signing.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Propose a narrower bilateral agreement instead.",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -14
+      }
+    },
+    "Regional Union — Border Consultation": {
+      "rating": 1,
+      "text": "Foreign officials have requested your response regarding the regional union. The immediate issue is: border consultation.",
+      "1": {
+        "text": "Arrange a private meeting to resolve the dispute.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 24
+      },
+      "2": {
+        "text": "Invite a neutral mediator.",
+        "M": -4,
+        "E": -4,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Issue a firm statement while keeping talks open.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": -14
+      }
+    },
+    "Regional Union — Emergency Appeal": {
+      "rating": 2,
+      "text": "A diplomatic development involving the regional union needs your attention. The immediate issue is: emergency appeal.",
+      "1": {
+        "text": "Offer a phased trade deal with safeguards.",
+        "M": -4,
+        "E": 24,
+        "P": 8,
+        "D": 32
+      },
+      "2": {
+        "text": "Create a joint group to settle technical details.",
+        "M": -4,
+        "E": 12,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Pause talks until the terms are clarified.",
+        "M": 4,
+        "E": -14,
+        "P": -7,
+        "D": -21
+      }
+    },
+    "Regional Union — Treaty Review": {
+      "rating": 3,
+      "text": "Your ambassadors report disagreement over the regional union. The immediate issue is: treaty review.",
+      "1": {
+        "text": "Send aid through an international agency.",
+        "M": -4,
+        "E": -28,
+        "P": 24,
+        "D": 32
+      },
+      "2": {
+        "text": "Coordinate a regional response and share costs.",
+        "M": -4,
+        "E": -14,
+        "P": 16,
+        "D": 40
+      },
+      "3": {
+        "text": "Provide limited aid with independent oversight.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 20
+      }
+    },
+    "Regional Union — Leadership Transition": {
+      "rating": 1,
+      "text": "An international announcement about the regional union has put pressure on your cabinet. The immediate issue is: leadership transition.",
+      "1": {
+        "text": "Host a summit with a neutral partner.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 28
+      },
+      "2": {
+        "text": "Draft an agreement with clear checkpoints.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 24
+      },
+      "3": {
+        "text": "Continue quiet diplomacy without public promises.",
+        "M": -4,
+        "E": -4,
+        "P": -7,
+        "D": 8
+      }
+    },
+    "Regional Union — Public Statement": {
+      "rating": 2,
+      "text": "Your advisers are split on how to handle the regional union. The immediate issue is: public statement.",
+      "1": {
+        "text": "Join the treaty and help shape its rules.",
+        "M": -4,
+        "E": -14,
+        "P": 12,
+        "D": 32
+      },
+      "2": {
+        "text": "Request stronger protections before signing.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Propose a narrower bilateral agreement instead.",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -14
+      }
+    },
+    "Major Trading Partner — Summit Invitation": {
+      "rating": 3,
+      "text": "Foreign officials have requested your response regarding the major trading partner. The immediate issue is: summit invitation.",
+      "1": {
+        "text": "Arrange a private meeting to resolve the dispute.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 40
+      },
+      "2": {
+        "text": "Invite a neutral mediator.",
+        "M": -4,
+        "E": -4,
+        "P": 8,
+        "D": 32
+      },
+      "3": {
+        "text": "Issue a firm statement while keeping talks open.",
+        "M": 8,
+        "E": -7,
+        "P": 4,
+        "D": -28
+      }
+    },
+    "Major Trading Partner — Trade Disagreement": {
+      "rating": 1,
+      "text": "A diplomatic development involving the major trading partner needs your attention. The immediate issue is: trade disagreement.",
+      "1": {
+        "text": "Offer a phased trade deal with safeguards.",
+        "M": -4,
+        "E": 20,
+        "P": 8,
+        "D": 24
+      },
+      "2": {
+        "text": "Create a joint group to settle technical details.",
+        "M": -4,
+        "E": 8,
+        "P": 8,
+        "D": 20
+      },
+      "3": {
+        "text": "Pause talks until the terms are clarified.",
+        "M": 4,
+        "E": -14,
+        "P": -7,
+        "D": -14
+      }
+    },
+    "Major Trading Partner — Peace Proposal": {
+      "rating": 2,
+      "text": "Your ambassadors report disagreement over the major trading partner. The immediate issue is: peace proposal.",
+      "1": {
+        "text": "Send aid through an international agency.",
+        "M": -4,
+        "E": -21,
+        "P": 20,
+        "D": 28
+      },
+      "2": {
+        "text": "Coordinate a regional response and share costs.",
+        "M": -4,
+        "E": -14,
+        "P": 12,
+        "D": 32
+      },
+      "3": {
+        "text": "Provide limited aid with independent oversight.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 16
+      }
+    },
+    "Major Trading Partner — Sanctions Warning": {
+      "rating": 3,
+      "text": "An international announcement about the major trading partner has put pressure on your cabinet. The immediate issue is: sanctions warning.",
+      "1": {
+        "text": "Host a summit with a neutral partner.",
+        "M": -4,
+        "E": -7,
+        "P": 16,
+        "D": 44
+      },
+      "2": {
+        "text": "Draft an agreement with clear checkpoints.",
+        "M": -4,
+        "E": 4,
+        "P": 8,
+        "D": 32
+      },
+      "3": {
+        "text": "Continue quiet diplomacy without public promises.",
+        "M": -4,
+        "E": -4,
+        "P": -7,
+        "D": 16
+      }
+    },
+    "Major Trading Partner — Joint Research Offer": {
+      "rating": 1,
+      "text": "Your advisers are split on how to handle the major trading partner. The immediate issue is: joint research offer.",
+      "1": {
+        "text": "Join the treaty and help shape its rules.",
+        "M": -4,
+        "E": -14,
+        "P": 8,
+        "D": 24
+      },
+      "2": {
+        "text": "Request stronger protections before signing.",
+        "M": -4,
+        "E": -7,
+        "P": 8,
+        "D": 16
+      },
+      "3": {
+        "text": "Propose a narrower bilateral agreement instead.",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -14
+      }
+    }
+  }
+}

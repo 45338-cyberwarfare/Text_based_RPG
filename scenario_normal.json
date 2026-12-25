@@ -1,0 +1,2510 @@
+{
+  "military": {
+    "Border Patrol — Funding Dispute": {
+      "rating": 1,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is funding dispute. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 4,
+        "P": -4,
+        "D": 8
+      },
+      "2": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 8,
+        "D": 7
+      },
+      "3": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -6, Economy -8).",
+        "M": -6,
+        "E": -8,
+        "P": 7,
+        "D": 6
+      }
+    },
+    "Border Patrol — Readiness Review": {
+      "rating": 2,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is readiness review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      },
+      "2": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -7, Diplomacy -4).",
+        "M": -7,
+        "E": 3,
+        "P": 8,
+        "D": -4
+      },
+      "3": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -7, Economy -6).",
+        "M": -7,
+        "E": -6,
+        "P": 6,
+        "D": 6
+      }
+    },
+    "Border Patrol — Equipment Shortage": {
+      "rating": 3,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is equipment shortage. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -8, Diplomacy -3).",
+        "M": 3,
+        "E": -8,
+        "P": 7,
+        "D": -3
+      },
+      "3": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 6,
+        "D": 8
+      }
+    },
+    "Border Patrol — Leadership Change": {
+      "rating": 1,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is leadership change. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -7, Public Support -4).",
+        "M": 4,
+        "E": -7,
+        "P": -4,
+        "D": 7
+      },
+      "3": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 4,
+        "P": 7,
+        "D": -3
+      }
+    },
+    "Border Patrol — Public Inquiry": {
+      "rating": 2,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is public inquiry. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -6, Economy -7).",
+        "M": -6,
+        "E": -7,
+        "P": 7,
+        "D": 8
+      },
+      "2": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 7,
+        "D": 7
+      },
+      "3": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -7, Diplomacy -4).",
+        "M": -7,
+        "E": 4,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "Border Patrol — Unexpected Incident": {
+      "rating": 3,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is unexpected incident. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 4,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -6, Diplomacy -4).",
+        "M": -6,
+        "E": 3,
+        "P": 8,
+        "D": -4
+      },
+      "3": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -8, Public Support -3).",
+        "M": 3,
+        "E": -8,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "Border Patrol — Modernisation Plan": {
+      "rating": 1,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is modernisation plan. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -8, Economy -6).",
+        "M": -8,
+        "E": -6,
+        "P": 8,
+        "D": 7
+      },
+      "2": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 8,
+        "D": 8
+      },
+      "3": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 3,
+        "P": -4,
+        "D": 6
+      }
+    },
+    "Border Patrol — Recruitment Drive": {
+      "rating": 2,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is recruitment drive. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 4,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -6, Diplomacy -4).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "Border Patrol — Security Warning": {
+      "rating": 3,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is security warning. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -6, Diplomacy -4).",
+        "M": 4,
+        "E": -6,
+        "P": 8,
+        "D": -4
+      },
+      "2": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 4,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -4, Diplomacy -4).",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -4
+      }
+    },
+    "Border Patrol — International Request": {
+      "rating": 1,
+      "text": "A developing situation involving border patrol has put pressure on your government. The immediate challenge is international request. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -6, Diplomacy -4).",
+        "M": -6,
+        "E": 3,
+        "P": 8,
+        "D": -4
+      },
+      "2": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 4,
+        "P": 6,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 4,
+        "P": -4,
+        "D": 7
+      }
+    },
+    "Naval Fleet — Funding Dispute": {
+      "rating": 2,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is funding dispute. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -8, Public Support -4).",
+        "M": 4,
+        "E": -8,
+        "P": -4,
+        "D": 7
+      },
+      "2": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 3,
+        "P": -3,
+        "D": 6
+      }
+    },
+    "Naval Fleet — Readiness Review": {
+      "rating": 3,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is readiness review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      },
+      "2": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -4, Diplomacy -3).",
+        "M": 4,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      },
+      "3": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 6,
+        "D": -3
+      }
+    },
+    "Naval Fleet — Equipment Shortage": {
+      "rating": 1,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is equipment shortage. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -8, Diplomacy -4).",
+        "M": 4,
+        "E": -8,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "Naval Fleet — Leadership Change": {
+      "rating": 2,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is leadership change. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 3,
+        "P": -3,
+        "D": 7
+      },
+      "2": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -8, Diplomacy -4).",
+        "M": 4,
+        "E": -8,
+        "P": 8,
+        "D": -4
+      },
+      "3": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 6,
+        "D": -3
+      }
+    },
+    "Naval Fleet — Public Inquiry": {
+      "rating": 3,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is public inquiry. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 3,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 4,
+        "P": 7,
+        "D": -3
+      }
+    },
+    "Naval Fleet — Unexpected Incident": {
+      "rating": 1,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is unexpected incident. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -4, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      },
+      "2": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 4,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "Naval Fleet — Modernisation Plan": {
+      "rating": 2,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is modernisation plan. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -4, Diplomacy -4).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -4
+      },
+      "2": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -8, Public Support -4).",
+        "M": 3,
+        "E": -8,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -4).",
+        "M": 4,
+        "E": 4,
+        "P": -3,
+        "D": -4
+      }
+    },
+    "Naval Fleet — Recruitment Drive": {
+      "rating": 3,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is recruitment drive. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -7, Public Support -4).",
+        "M": 4,
+        "E": -7,
+        "P": -4,
+        "D": 6
+      },
+      "2": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 4,
+        "P": -3,
+        "D": 7
+      },
+      "3": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      }
+    },
+    "Naval Fleet — Security Warning": {
+      "rating": 1,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is security warning. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 6,
+        "D": 7
+      },
+      "2": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 7
+      },
+      "3": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "Naval Fleet — International Request": {
+      "rating": 2,
+      "text": "A developing situation involving naval fleet has put pressure on your government. The immediate challenge is international request. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -6, Diplomacy -3).",
+        "M": 4,
+        "E": -6,
+        "P": 7,
+        "D": -3
+      },
+      "2": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -7, Diplomacy -4).",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": -4
+      },
+      "3": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -8, Economy -6).",
+        "M": -8,
+        "E": -6,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Air Defence — Funding Dispute": {
+      "rating": 3,
+      "text": "A developing situation involving air defence has put pressure on your government. The immediate challenge is funding dispute. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 4,
+        "P": 7,
+        "D": -3
+      },
+      "2": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 7,
+        "D": 8
+      },
+      "3": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -7, Public Support -4).",
+        "M": 3,
+        "E": -7,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "Air Defence — Readiness Review": {
+      "rating": 1,
+      "text": "A developing situation involving air defence has put pressure on your government. The immediate challenge is readiness review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 6
+      },
+      "3": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -6, Diplomacy -4).",
+        "M": 3,
+        "E": -6,
+        "P": 7,
+        "D": -4
+      }
+    },
+    "Air Defence — Equipment Shortage": {
+      "rating": 2,
+      "text": "A developing situation involving air defence has put pressure on your government. The immediate challenge is equipment shortage. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -6, Diplomacy -4).",
+        "M": 3,
+        "E": -6,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Improve readiness through better logistics and carefully targeted procurement. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Reinforce security while reassuring the public with visible protective measures. (Economy -7, Diplomacy -3).",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      }
+    },
+    "Air Defence — Leadership Change": {
+      "rating": 3,
+      "text": "A developing situation involving air defence has put pressure on your government. The immediate challenge is leadership change. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -7, Public Support -4).",
+        "M": 3,
+        "E": -7,
+        "P": -4,
+        "D": 7
+      },
+      "2": {
+        "text": "Negotiate shared funding and logistics support with regional partners. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -8, Public Support -3).",
+        "M": 3,
+        "E": -8,
+        "P": -3,
+        "D": 6
+      }
+    },
+    "Air Defence — Public Inquiry": {
+      "rating": 1,
+      "text": "A developing situation involving air defence has put pressure on your government. The immediate challenge is public inquiry. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Increase civilian oversight and brief regional partners on the security plan. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 8,
+        "D": 7
+      },
+      "2": {
+        "text": "Coordinate defence planning with trusted international partners. (Economy -8, Public Support -3).",
+        "M": 3,
+        "E": -8,
+        "P": -3,
+        "D": 6
+      },
+      "3": {
+        "text": "Protect essential services while funding targeted security upgrades. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 4,
+        "P": 7,
+        "D": -3
+      }
+    }
+  },
+  "economic": {
+    "Small Businesses — Tax Reform Debate": {
+      "rating": 1,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is tax reform debate. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "2": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -8, Diplomacy -3).",
+        "M": 4,
+        "E": -8,
+        "P": 6,
+        "D": -3
+      },
+      "3": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -6, Diplomacy -4).",
+        "M": 3,
+        "E": -6,
+        "P": 7,
+        "D": -4
+      }
+    },
+    "Small Businesses — Investment Proposal": {
+      "rating": 2,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is investment proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 3,
+        "P": -4,
+        "D": 8
+      },
+      "2": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -4
+      },
+      "3": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      }
+    },
+    "Small Businesses — Supply Shortage": {
+      "rating": 3,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is supply shortage. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -8, Public Support -4).",
+        "M": 3,
+        "E": -8,
+        "P": -4,
+        "D": 6
+      },
+      "2": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 3,
+        "P": -4,
+        "D": 7
+      },
+      "3": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      }
+    },
+    "Small Businesses — Price Surge": {
+      "rating": 1,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is price surge. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 4,
+        "P": -4,
+        "D": 7
+      },
+      "2": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -6, Diplomacy -3).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -3
+      },
+      "3": {
+        "text": "Protect household confidence and consult community representatives. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 8,
+        "D": 6
+      }
+    },
+    "Small Businesses — Jobs Report": {
+      "rating": 2,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is jobs report. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -6, Public Support -4).",
+        "M": 4,
+        "E": -6,
+        "P": -4,
+        "D": 7
+      },
+      "2": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 3,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "Small Businesses — Budget Review": {
+      "rating": 3,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is budget review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -7, Public Support -3).",
+        "M": 3,
+        "E": -7,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Protect household confidence and consult community representatives. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 7,
+        "D": 6
+      },
+      "3": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "Small Businesses — Export Opportunity": {
+      "rating": 1,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is export opportunity. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 3,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 4,
+        "P": 8,
+        "D": -4
+      }
+    },
+    "Small Businesses — Regulatory Dispute": {
+      "rating": 2,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is regulatory dispute. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 4,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -6, Public Support -3).",
+        "M": 4,
+        "E": -6,
+        "P": -3,
+        "D": 6
+      }
+    },
+    "Small Businesses — Infrastructure Plan": {
+      "rating": 3,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is infrastructure plan. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 4,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 8,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 3,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "Small Businesses — Market Shock": {
+      "rating": 1,
+      "text": "A developing situation involving small businesses has put pressure on your government. The immediate challenge is market shock. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect household confidence and consult community representatives. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 6,
+        "D": 7
+      },
+      "2": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 4,
+        "P": -3,
+        "D": 7
+      },
+      "3": {
+        "text": "Protect household confidence and consult community representatives. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 7,
+        "D": 7
+      }
+    },
+    "National Railways — Tax Reform Debate": {
+      "rating": 2,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is tax reform debate. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -4, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -4,
+        "D": -4
+      },
+      "2": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 3,
+        "P": -4,
+        "D": 7
+      },
+      "3": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -6, Diplomacy -3).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -3
+      }
+    },
+    "National Railways — Investment Proposal": {
+      "rating": 3,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is investment proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -4, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -4,
+        "D": -4
+      },
+      "2": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -7, Diplomacy -4).",
+        "M": -7,
+        "E": 4,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Protect household confidence and consult community representatives. (Military -6, Economy -8).",
+        "M": -6,
+        "E": -8,
+        "P": 6,
+        "D": 7
+      }
+    },
+    "National Railways — Supply Shortage": {
+      "rating": 1,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is supply shortage. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -8, Diplomacy -3).",
+        "M": 3,
+        "E": -8,
+        "P": 6,
+        "D": -3
+      },
+      "2": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -7, Public Support -3).",
+        "M": 3,
+        "E": -7,
+        "P": -3,
+        "D": 7
+      },
+      "3": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      }
+    },
+    "National Railways — Price Surge": {
+      "rating": 2,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is price surge. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 7
+      },
+      "2": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -8, Public Support -3).",
+        "M": 3,
+        "E": -8,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -6, Public Support -4).",
+        "M": 3,
+        "E": -6,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "National Railways — Jobs Report": {
+      "rating": 3,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is jobs report. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 6,
+        "D": -3
+      },
+      "2": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 4,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -6, Diplomacy -4).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "National Railways — Budget Review": {
+      "rating": 1,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is budget review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect household confidence and consult community representatives. (Military -6, Economy -8).",
+        "M": -6,
+        "E": -8,
+        "P": 6,
+        "D": 7
+      },
+      "2": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -6, Diplomacy -3).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -3
+      },
+      "3": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -8, Public Support -3).",
+        "M": 3,
+        "E": -8,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "National Railways — Export Opportunity": {
+      "rating": 2,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is export opportunity. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -4, Diplomacy -4).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -4
+      },
+      "2": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -4).",
+        "M": 4,
+        "E": 4,
+        "P": -3,
+        "D": -4
+      },
+      "3": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -4
+      }
+    },
+    "National Railways — Regulatory Dispute": {
+      "rating": 3,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is regulatory dispute. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 3,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Protect household confidence and consult community representatives. (Military -7, Economy -6).",
+        "M": -7,
+        "E": -6,
+        "P": 7,
+        "D": 8
+      },
+      "3": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -6, Diplomacy -3).",
+        "M": 3,
+        "E": -6,
+        "P": 6,
+        "D": -3
+      }
+    },
+    "National Railways — Infrastructure Plan": {
+      "rating": 1,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is infrastructure plan. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect household confidence and consult community representatives. (Military -8, Economy -7).",
+        "M": -8,
+        "E": -7,
+        "P": 7,
+        "D": 7
+      },
+      "2": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 4,
+        "P": -4,
+        "D": 6
+      },
+      "3": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      }
+    },
+    "National Railways — Market Shock": {
+      "rating": 2,
+      "text": "A developing situation involving national railways has put pressure on your government. The immediate challenge is market shock. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      },
+      "2": {
+        "text": "Protect household confidence and consult community representatives. (Military -6, Economy -7).",
+        "M": -6,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      },
+      "3": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 3,
+        "P": -4,
+        "D": 6
+      }
+    },
+    "Agriculture Sector — Tax Reform Debate": {
+      "rating": 3,
+      "text": "A developing situation involving agriculture sector has put pressure on your government. The immediate challenge is tax reform debate. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -8, Diplomacy -4).",
+        "M": 3,
+        "E": -8,
+        "P": 6,
+        "D": -4
+      },
+      "2": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 4,
+        "P": 7,
+        "D": -4
+      },
+      "3": {
+        "text": "Build trade and investment links with reliable international partners. (Economy -7, Public Support -4).",
+        "M": 3,
+        "E": -7,
+        "P": -4,
+        "D": 7
+      }
+    },
+    "Agriculture Sector — Investment Proposal": {
+      "rating": 1,
+      "text": "A developing situation involving agriculture sector has put pressure on your government. The immediate challenge is investment proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -8, Diplomacy -4).",
+        "M": 4,
+        "E": -8,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Pair targeted business support with visible protections for households. (Economy -8, Diplomacy -4).",
+        "M": 3,
+        "E": -8,
+        "P": 7,
+        "D": -4
+      },
+      "3": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 3,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "Agriculture Sector — Supply Shortage": {
+      "rating": 2,
+      "text": "A developing situation involving agriculture sector has put pressure on your government. The immediate challenge is supply shortage. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 3,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 4,
+        "P": 7,
+        "D": -4
+      },
+      "3": {
+        "text": "Protect household confidence and consult community representatives. (Military -7, Economy -6).",
+        "M": -7,
+        "E": -6,
+        "P": 8,
+        "D": 7
+      }
+    },
+    "Agriculture Sector — Price Surge": {
+      "rating": 3,
+      "text": "A developing situation involving agriculture sector has put pressure on your government. The immediate challenge is price surge. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Protect household confidence and consult community representatives. (Military -7, Economy -6).",
+        "M": -7,
+        "E": -6,
+        "P": 6,
+        "D": 6
+      },
+      "2": {
+        "text": "Protect household confidence and consult community representatives. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 6,
+        "D": 8
+      },
+      "3": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      }
+    },
+    "Agriculture Sector — Jobs Report": {
+      "rating": 1,
+      "text": "A developing situation involving agriculture sector has put pressure on your government. The immediate challenge is jobs report. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Support growth sectors while protecting households from sudden price shocks. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Strengthen economic resilience while improving the security of key supply routes. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate a cost-sharing recovery plan with external partners. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      }
+    }
+  },
+  "public": {
+    "Public Hospitals — Nationwide Petition": {
+      "rating": 1,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is nationwide petition. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      },
+      "3": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 3,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "Public Hospitals — Service Review": {
+      "rating": 2,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is service review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      },
+      "2": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 4,
+        "P": -3,
+        "D": -4
+      },
+      "3": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -8, Diplomacy -3).",
+        "M": 3,
+        "E": -8,
+        "P": 8,
+        "D": -3
+      }
+    },
+    "Public Hospitals — Budget Disagreement": {
+      "rating": 3,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is budget disagreement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult communities and publish transparent service commitments. (Military -8, Economy -6).",
+        "M": -8,
+        "E": -6,
+        "P": 8,
+        "D": 6
+      },
+      "2": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Community Campaign": {
+      "rating": 1,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is community campaign. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult communities and publish transparent service commitments. (Military -8, Economy -7).",
+        "M": -8,
+        "E": -7,
+        "P": 6,
+        "D": 6
+      },
+      "2": {
+        "text": "Consult communities and publish transparent service commitments. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 7,
+        "D": 6
+      },
+      "3": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 4,
+        "P": -4,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Unexpected Shortfall": {
+      "rating": 2,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is unexpected shortfall. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 4,
+        "P": 8,
+        "D": -4
+      },
+      "2": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 6
+      },
+      "3": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 3,
+        "P": -4,
+        "D": 7
+      }
+    },
+    "Public Hospitals — Reform Proposal": {
+      "rating": 3,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is reform proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -4
+      },
+      "2": {
+        "text": "Consult communities and publish transparent service commitments. (Military -8, Economy -6).",
+        "M": -8,
+        "E": -6,
+        "P": 6,
+        "D": 6
+      },
+      "3": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "Public Hospitals — Public Demonstration": {
+      "rating": 1,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is public demonstration. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -6, Diplomacy -3).",
+        "M": 3,
+        "E": -6,
+        "P": 7,
+        "D": -3
+      },
+      "2": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -4
+      },
+      "3": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 6
+      }
+    },
+    "Public Hospitals — Media Investigation": {
+      "rating": 2,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is media investigation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -6, Diplomacy -4).",
+        "M": 4,
+        "E": -6,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Consult communities and publish transparent service commitments. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 8,
+        "D": 7
+      },
+      "3": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -6, Diplomacy -3).",
+        "M": 3,
+        "E": -6,
+        "P": 8,
+        "D": -3
+      }
+    },
+    "Public Hospitals — Local Emergency": {
+      "rating": 3,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is local emergency. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "2": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Consult communities and publish transparent service commitments. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 6,
+        "D": 8
+      }
+    },
+    "Public Hospitals — Election Promise": {
+      "rating": 1,
+      "text": "A developing situation involving public hospitals has put pressure on your government. The immediate challenge is election promise. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -7, Diplomacy -4).",
+        "M": -7,
+        "E": 3,
+        "P": 8,
+        "D": -4
+      },
+      "2": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 4,
+        "P": -3,
+        "D": 7
+      },
+      "3": {
+        "text": "Consult communities and publish transparent service commitments. (Military -6, Economy -8).",
+        "M": -6,
+        "E": -8,
+        "P": 6,
+        "D": 8
+      }
+    },
+    "School System — Nationwide Petition": {
+      "rating": 2,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is nationwide petition. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -4).",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": -4
+      },
+      "3": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -4, Diplomacy -3).",
+        "M": 4,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "School System — Service Review": {
+      "rating": 3,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is service review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      },
+      "2": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 3,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 3,
+        "P": -3,
+        "D": 8
+      }
+    },
+    "School System — Budget Disagreement": {
+      "rating": 1,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is budget disagreement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 3,
+        "P": -4,
+        "D": 8
+      },
+      "2": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      },
+      "3": {
+        "text": "Consult communities and publish transparent service commitments. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 6,
+        "D": 7
+      }
+    },
+    "School System — Community Campaign": {
+      "rating": 2,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is community campaign. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 3,
+        "P": -4,
+        "D": 6
+      },
+      "2": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -7, Public Support -4).",
+        "M": 3,
+        "E": -7,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 3,
+        "P": 7,
+        "D": -4
+      }
+    },
+    "School System — Unexpected Shortfall": {
+      "rating": 3,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is unexpected shortfall. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -7, Public Support -3).",
+        "M": 3,
+        "E": -7,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 3,
+        "P": -3,
+        "D": -3
+      },
+      "3": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -6, Public Support -3).",
+        "M": 4,
+        "E": -6,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "School System — Reform Proposal": {
+      "rating": 1,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is reform proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -7, Public Support -4).",
+        "M": -7,
+        "E": 4,
+        "P": -4,
+        "D": 8
+      },
+      "2": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -6, Diplomacy -4).",
+        "M": -6,
+        "E": 4,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -3, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      }
+    },
+    "School System — Public Demonstration": {
+      "rating": 2,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is public demonstration. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 3,
+        "P": 6,
+        "D": -3
+      },
+      "3": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -7, Public Support -3).",
+        "M": 4,
+        "E": -7,
+        "P": -3,
+        "D": 6
+      }
+    },
+    "School System — Media Investigation": {
+      "rating": 3,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is media investigation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -3).",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -4).",
+        "M": 4,
+        "E": -7,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      }
+    },
+    "School System — Local Emergency": {
+      "rating": 1,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is local emergency. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 4,
+        "P": -4,
+        "D": 7
+      },
+      "2": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 6
+      },
+      "3": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -4, Diplomacy -3).",
+        "M": 4,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "School System — Election Promise": {
+      "rating": 2,
+      "text": "A developing situation involving school system has put pressure on your government. The immediate challenge is election promise. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -6, Public Support -3).",
+        "M": 4,
+        "E": -6,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Consult communities and publish transparent service commitments. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 8,
+        "D": 7
+      },
+      "3": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -7, Diplomacy -4).",
+        "M": -7,
+        "E": 4,
+        "P": 7,
+        "D": -4
+      }
+    },
+    "City Transport — Nationwide Petition": {
+      "rating": 3,
+      "text": "A developing situation involving city transport has put pressure on your government. The immediate challenge is nationwide petition. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -6, Diplomacy -3).",
+        "M": 3,
+        "E": -6,
+        "P": 7,
+        "D": -3
+      },
+      "3": {
+        "text": "Improve service delivery while tightening procurement and budget controls. (Public Support -4, Diplomacy -4).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -4
+      }
+    },
+    "City Transport — Service Review": {
+      "rating": 1,
+      "text": "A developing situation involving city transport has put pressure on your government. The immediate challenge is service review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Coordinate public-service improvements with regional partners. (Economy -7, Public Support -3).",
+        "M": 4,
+        "E": -7,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -6, Diplomacy -4).",
+        "M": 3,
+        "E": -6,
+        "P": 8,
+        "D": -4
+      },
+      "3": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -4).",
+        "M": 4,
+        "E": -7,
+        "P": 7,
+        "D": -4
+      }
+    },
+    "City Transport — Budget Disagreement": {
+      "rating": 2,
+      "text": "A developing situation involving city transport has put pressure on your government. The immediate challenge is budget disagreement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult communities and publish transparent service commitments. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 7,
+        "D": 6
+      },
+      "2": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -6, Diplomacy -4).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Consult communities and publish transparent service commitments. (Military -7, Economy -6).",
+        "M": -7,
+        "E": -6,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "City Transport — Community Campaign": {
+      "rating": 3,
+      "text": "A developing situation involving city transport has put pressure on your government. The immediate challenge is community campaign. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult communities and publish transparent service commitments. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 7,
+        "D": 6
+      },
+      "2": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -6, Diplomacy -4).",
+        "M": -6,
+        "E": 4,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      }
+    },
+    "City Transport — Unexpected Shortfall": {
+      "rating": 1,
+      "text": "A developing situation involving city transport has put pressure on your government. The immediate challenge is unexpected shortfall. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Improve services while directing funding toward high-impact programmes. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 4,
+        "P": 7,
+        "D": -3
+      },
+      "2": {
+        "text": "Partner with outside institutions to improve service capacity and funding. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 7
+      },
+      "3": {
+        "text": "Expand frontline support and communicate clear benefits to the public. (Economy -7, Diplomacy -3).",
+        "M": 3,
+        "E": -7,
+        "P": 6,
+        "D": -3
+      }
+    }
+  },
+  "diplomacy": {
+    "Neighbouring State — Summit Invitation": {
+      "rating": 1,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is summit invitation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 3,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -8, Diplomacy -3).",
+        "M": 3,
+        "E": -8,
+        "P": 7,
+        "D": -3
+      },
+      "3": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "Neighbouring State — Trade Disagreement": {
+      "rating": 2,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is trade disagreement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -6, Public Support -3).",
+        "M": 3,
+        "E": -6,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 7,
+        "D": 8
+      },
+      "3": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 8,
+        "D": 8
+      }
+    },
+    "Neighbouring State — Peace Proposal": {
+      "rating": 3,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is peace proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -7, Diplomacy -3).",
+        "M": 4,
+        "E": -7,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 3,
+        "P": 7,
+        "D": -4
+      },
+      "3": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 8
+      }
+    },
+    "Neighbouring State — Sanctions Warning": {
+      "rating": 1,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is sanctions warning. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -6, Diplomacy -4).",
+        "M": 3,
+        "E": -6,
+        "P": 8,
+        "D": -4
+      },
+      "2": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -6, Diplomacy -4).",
+        "M": -6,
+        "E": 3,
+        "P": 7,
+        "D": -4
+      },
+      "3": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -7, Diplomacy -4).",
+        "M": 4,
+        "E": -7,
+        "P": 7,
+        "D": -4
+      }
+    },
+    "Neighbouring State — Joint Research Offer": {
+      "rating": 2,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is joint research offer. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -7, Economy -8).",
+        "M": -7,
+        "E": -8,
+        "P": 7,
+        "D": 7
+      },
+      "2": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      },
+      "3": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 3,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "Neighbouring State — Border Consultation": {
+      "rating": 3,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is border consultation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -4).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -4
+      },
+      "2": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 3,
+        "P": 8,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 3,
+        "P": -3,
+        "D": 8
+      }
+    },
+    "Neighbouring State — Emergency Appeal": {
+      "rating": 1,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is emergency appeal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 4,
+        "P": 7,
+        "D": -3
+      },
+      "2": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 8,
+        "D": 6
+      },
+      "3": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -7, Diplomacy -4).",
+        "M": 3,
+        "E": -7,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "Neighbouring State — Treaty Review": {
+      "rating": 2,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is treaty review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 8,
+        "D": -3
+      },
+      "2": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -4
+      },
+      "3": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -4).",
+        "M": 4,
+        "E": 3,
+        "P": -4,
+        "D": -4
+      }
+    },
+    "Neighbouring State — Leadership Transition": {
+      "rating": 3,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is leadership transition. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -7, Public Support -3).",
+        "M": 4,
+        "E": -7,
+        "P": -3,
+        "D": 8
+      },
+      "3": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      }
+    },
+    "Neighbouring State — Public Statement": {
+      "rating": 1,
+      "text": "A developing situation involving neighbouring state has put pressure on your government. The immediate challenge is public statement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      },
+      "2": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      },
+      "3": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -6, Economy -6).",
+        "M": -6,
+        "E": -6,
+        "P": 8,
+        "D": 6
+      }
+    },
+    "Regional Union — Summit Invitation": {
+      "rating": 2,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is summit invitation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -4).",
+        "M": 4,
+        "E": 3,
+        "P": -4,
+        "D": -4
+      },
+      "2": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -6, Public Support -4).",
+        "M": 3,
+        "E": -6,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      }
+    },
+    "Regional Union — Trade Disagreement": {
+      "rating": 3,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is trade disagreement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 4,
+        "P": 6,
+        "D": -3
+      },
+      "2": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -8, Economy -6).",
+        "M": -8,
+        "E": -6,
+        "P": 7,
+        "D": 8
+      },
+      "3": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -8, Public Support -4).",
+        "M": 4,
+        "E": -8,
+        "P": -4,
+        "D": 6
+      }
+    },
+    "Regional Union — Peace Proposal": {
+      "rating": 1,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is peace proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -3, Diplomacy -3).",
+        "M": 4,
+        "E": 4,
+        "P": -3,
+        "D": -3
+      },
+      "2": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 4,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -8, Diplomacy -4).",
+        "M": -8,
+        "E": 4,
+        "P": 6,
+        "D": -4
+      }
+    },
+    "Regional Union — Sanctions Warning": {
+      "rating": 2,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is sanctions warning. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -6, Economy -7).",
+        "M": -6,
+        "E": -7,
+        "P": 6,
+        "D": 8
+      },
+      "2": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 6
+      },
+      "3": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -7, Diplomacy -3).",
+        "M": -7,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      }
+    },
+    "Regional Union — Joint Research Offer": {
+      "rating": 3,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is joint research offer. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -6, Public Support -4).",
+        "M": 4,
+        "E": -6,
+        "P": -4,
+        "D": 8
+      },
+      "2": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -8, Diplomacy -4).",
+        "M": 4,
+        "E": -8,
+        "P": 7,
+        "D": -4
+      },
+      "3": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -8, Diplomacy -3).",
+        "M": -8,
+        "E": 3,
+        "P": 6,
+        "D": -3
+      }
+    },
+    "Regional Union — Border Consultation": {
+      "rating": 1,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is border consultation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -7, Diplomacy -4).",
+        "M": 4,
+        "E": -7,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -8, Economy -8).",
+        "M": -8,
+        "E": -8,
+        "P": 6,
+        "D": 6
+      },
+      "3": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -8, Economy -7).",
+        "M": -8,
+        "E": -7,
+        "P": 8,
+        "D": 7
+      }
+    },
+    "Regional Union — Emergency Appeal": {
+      "rating": 2,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is emergency appeal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -7, Diplomacy -4).",
+        "M": 3,
+        "E": -7,
+        "P": 7,
+        "D": -4
+      },
+      "2": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -7, Public Support -4).",
+        "M": 4,
+        "E": -7,
+        "P": -4,
+        "D": 8
+      },
+      "3": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -3).",
+        "M": 3,
+        "E": 4,
+        "P": -4,
+        "D": -3
+      }
+    },
+    "Regional Union — Treaty Review": {
+      "rating": 3,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is treaty review. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 8,
+        "D": 7
+      },
+      "2": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 4,
+        "P": -4,
+        "D": 6
+      },
+      "3": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -7, Public Support -3).",
+        "M": 4,
+        "E": -7,
+        "P": -3,
+        "D": 7
+      }
+    },
+    "Regional Union — Leadership Transition": {
+      "rating": 1,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is leadership transition. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 4,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -4, Diplomacy -4).",
+        "M": 4,
+        "E": 3,
+        "P": -4,
+        "D": -4
+      },
+      "3": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 4,
+        "P": -3,
+        "D": 6
+      }
+    },
+    "Regional Union — Public Statement": {
+      "rating": 2,
+      "text": "A developing situation involving regional union has put pressure on your government. The immediate challenge is public statement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -3).",
+        "M": -6,
+        "E": 3,
+        "P": -3,
+        "D": 8
+      },
+      "2": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -8, Public Support -3).",
+        "M": -8,
+        "E": 4,
+        "P": -3,
+        "D": 6
+      },
+      "3": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -8, Public Support -3).",
+        "M": 4,
+        "E": -8,
+        "P": -3,
+        "D": 8
+      }
+    },
+    "Major Trading Partner — Summit Invitation": {
+      "rating": 3,
+      "text": "A developing situation involving major trading partner has put pressure on your government. The immediate challenge is summit invitation. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -7, Public Support -3).",
+        "M": 4,
+        "E": -7,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 4,
+        "P": 8,
+        "D": -3
+      },
+      "3": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -6, Public Support -4).",
+        "M": -6,
+        "E": 3,
+        "P": -4,
+        "D": 7
+      }
+    },
+    "Major Trading Partner — Trade Disagreement": {
+      "rating": 1,
+      "text": "A developing situation involving major trading partner has put pressure on your government. The immediate challenge is trade disagreement. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -6, Economy -8).",
+        "M": -6,
+        "E": -8,
+        "P": 8,
+        "D": 6
+      },
+      "2": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -8, Public Support -4).",
+        "M": -8,
+        "E": 3,
+        "P": -4,
+        "D": 7
+      },
+      "3": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -8, Economy -7).",
+        "M": -8,
+        "E": -7,
+        "P": 6,
+        "D": 8
+      }
+    },
+    "Major Trading Partner — Peace Proposal": {
+      "rating": 2,
+      "text": "A developing situation involving major trading partner has put pressure on your government. The immediate challenge is peace proposal. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Negotiate trade terms and share the cost of implementation. (Military -7, Public Support -3).",
+        "M": -7,
+        "E": 3,
+        "P": -3,
+        "D": 6
+      },
+      "2": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -8, Diplomacy -4).",
+        "M": 3,
+        "E": -8,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Consult citizens and regional partners before finalizing the agreement. (Military -7, Economy -7).",
+        "M": -7,
+        "E": -7,
+        "P": 6,
+        "D": 6
+      }
+    },
+    "Major Trading Partner — Sanctions Warning": {
+      "rating": 3,
+      "text": "A developing situation involving major trading partner has put pressure on your government. The immediate challenge is sanctions warning. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Strengthen bilateral coordination and joint planning. (Economy -7, Public Support -4).",
+        "M": 3,
+        "E": -7,
+        "P": -4,
+        "D": 8
+      },
+      "2": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -6, Diplomacy -4).",
+        "M": 4,
+        "E": -6,
+        "P": 6,
+        "D": -4
+      },
+      "3": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -7, Diplomacy -3).",
+        "M": 4,
+        "E": -7,
+        "P": 6,
+        "D": -3
+      }
+    },
+    "Major Trading Partner — Joint Research Offer": {
+      "rating": 1,
+      "text": "A developing situation involving major trading partner has put pressure on your government. The immediate challenge is joint research offer. How will you respond while keeping the country stable?",
+      "1": {
+        "text": "Pair international cooperation with practical economic and public-service benefits. (Military -6, Diplomacy -3).",
+        "M": -6,
+        "E": 3,
+        "P": 7,
+        "D": -3
+      },
+      "2": {
+        "text": "Use a negotiated agreement to protect trade and maintain national readiness. (Public Support -3, Diplomacy -4).",
+        "M": 3,
+        "E": 3,
+        "P": -3,
+        "D": -4
+      },
+      "3": {
+        "text": "Build a public mandate for a security-conscious diplomatic initiative. (Economy -6, Diplomacy -3).",
+        "M": 4,
+        "E": -6,
+        "P": 8,
+        "D": -3
+      }
+    }
+  }
+}
